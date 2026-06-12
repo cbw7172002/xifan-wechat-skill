@@ -17,6 +17,7 @@ Transform **Markdown articles** into **beautiful, publish-ready HTML** for WeCha
 - [Architecture](#architecture)
 - [Template Categories](#template-categories)
 - [Asset Library](#asset-library)
+- [WeChat Publishing Tool](#wechat-publishing-tool)
 - [Scripts](#scripts)
 - [Configuration](#configuration)
 - [Usage](#usage)
@@ -35,6 +36,7 @@ When you provide a Markdown article, this skill automatically:
 7. **Inserts** special areas (opening intro, follow-CTA, custom code blocks)
 8. **Validates** WeChat compatibility (inline styles only, no `<style>` tags)
 9. **Outputs** a single, clean HTML file ready for WeChat Official Account publishing
+10. **Creates drafts** on WeChat Official Account platform via `wechat_publisher.py`
 
 ## Quick Start
 
@@ -179,6 +181,71 @@ Each asset is stored as a JSON file (`data.json`) with:
 - `code` — complete inline-style HTML ready for insertion
 - `asset` — list of image references (preserved during replacement)
 
+## WeChat Publishing Tool
+
+After generating the HTML article, use `scripts/wechat_publisher.py` to publish it directly to your WeChat Official Account as a draft.
+
+### Features
+
+1. **Auto-configuration** — Reads `WECHAT_APPID`, `WECHAT_APPSECRET`, `WECHAT_AUTHOR` from `.env`
+2. **Access token management** — Automatically fetches and caches the 2-hour valid token
+3. **Image upload** — Uploads cover thumbnail + article body images to WeChat servers
+4. **Cover selection** — Prompts user to choose a cover icon/emoji from configured options
+5. **Smart summary** — Auto-extracts article summary from HTML, respects 120-byte WeChat limit
+6. **Draft creation** — Creates a draft with title, content, cover, author, and summary
+
+### Usage
+
+```python
+import subprocess, sys
+
+# In your Claude Code session, after generating HTML:
+result = subprocess.run(
+    ["python3", "scripts/wechat_publisher.py"],
+    capture_output=True, text=True
+)
+# The script will prompt for title, summary, cover choice
+# Then creates a draft on your Official Account
+```
+
+### .env Configuration
+
+```env
+# WeChat Official Account credentials
+WECHAT_APPID=wx_your_app_id
+WECHAT_APPSECRET=your_app_secret
+WECHAT_AUTHOR=饭哥
+
+# Optional: cover icon options (comma-separated)
+COVER_ICONS=祝贺,恭喜,🎉,🏆,🎊,👏,🌟,🔥
+
+# Optional: summary character limit (default: 40 Chinese chars)
+WECHAT_SUMMARY_LIMIT=40
+```
+
+### Workflow
+
+```
+Generate HTML Article
+        │
+        ▼
+  python scripts/wechat_publisher.py
+        │
+        ├─ Read .env → AppID/AppSecret/Author
+        │
+        ├─ Get access_token (2hr expiry)
+        │
+        ├─ Upload cover thumbnail → thumb_media_id
+        │
+        ├─ Upload article images
+        │
+        ├─ Prompt: Choose cover icon
+        │
+        ├─ Prompt: Confirm title & summary
+        │
+        └─ Create draft → media_id
+```
+
 ## Scripts
 
 | Script | Purpose | Phase |
@@ -194,6 +261,7 @@ Each asset is stored as a JSON file (`data.json`) with:
 | `remove_absolute.py` | Remove `position: absolute` (not supported in WeChat) | 10 |
 | `remove_header_footer.py` | Convert `<header>`/`<footer>` to `<section>` | 10 |
 | `extract_images.py` | Extract image URLs from Markdown (debugging) | — |
+| `wechat_publisher.py` | Publish HTML to WeChat OA as draft (upload, cover, title, summary) | — |
 
 ## Configuration
 
