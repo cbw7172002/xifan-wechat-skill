@@ -1,0 +1,5 @@
+{
+  "style_name": "蓝色几何形状色块圆角边框向下箭头引导阅读原文",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"88574\"><section style=\"\n    margin: 10px 10px 0;\n\"><section style=\"margin-top: -1px; visibility: visible; width: 150px; border-radius: 10px; text-align: center; padding: 20px 0; background: #00BCD4;transform: rotate(7deg);-webkit-transform: rotate(7deg);-moz-transform: rotate(7deg);-o-transform: rotate(7deg);\"><span style=\"font-size:18px;color: #fff;\">点击下方<br>阅读原文</span></section><section style=\"margin-top: -10px;margin-right: auto;margin-left: 30px;float: none;width: 0px;height: 0px;border-left: 0px solid transparent;border-right: 25px solid transparent;border-top: 51px solid rgb(0, 188, 212);box-sizing: border-box;transform: rotate(10deg);\"></section></section></section>",
+  "asset": []
+}

@@ -1,0 +1,8 @@
+{
+  "style_name": "中秋节图片标题古风清新绿色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"147925\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section style=\"display: flex;align-items: flex-end;\"><section style=\"flex-shrink: 0;z-index: 5;\"><section class=\"assistant\" style=\"width: 50px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.4016666666666666\" data-w=\"600\"></section></section><section style=\"margin-left: -25px;margin-bottom: 3px;\"><section class=\"assistant\" style=\"width: 20px;margin-left: auto;margin-right: -10px;margin-bottom: -6px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.9056603773584906\" data-w=\"106\"></section><section style=\"border: 1px solid #84ac67;padding: 5px;box-sizing:border-box;\"><section style=\"background-color: #84ac67;padding: 5px 15px 5px 30px;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #ffffff;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">月圆人团圆</strong></section></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.png"
+  ]
+}

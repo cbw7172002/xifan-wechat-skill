@@ -1,0 +1,8 @@
+{
+  "style_name": "国际护士节单图简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"172513\"><section style=\"margin: 10px auto;\"><section style=\"border: 1px solid #5bb2ff;padding: 10px 10px 5px;margin: 0 5px;box-sizing:border-box;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.6693548387096774\" data-w=\"496\"></section><section style=\"margin-top: 6px;\"><section style=\"font-size: 14px;color: #ffb79e;text-align: left;\"><span class=\"135brush\" data-brushtype=\"text\">INTERNATIONAL NURSES DAY</span></section></section></section><section class=\"assistant\" style=\"width: 30px;margin-left: auto;margin-top: -40px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.4815533980582525\" data-w=\"1545\"></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

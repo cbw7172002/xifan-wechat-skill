@@ -1,0 +1,9 @@
+{
+  "style_name": "国家安全教育日双图简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"171386\"><section style=\"margin: 10px auto;\"><section data-op=\"division\" style=\"display: flex;justify-content: space-between;\"><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.1935483870967742\" data-w=\"248\"></section></section><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.1935483870967742\" data-w=\"248\"></section></section></section><section style=\"display: flex;align-items: flex-start;margin-top: 5px;\"><section style=\"height: 1px;width: 50%;border-top: 1px solid #205ad7;box-sizing:border-box;max-width:50% !important;\"></section><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 30px;margin-top: -18px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.gif\" data-ratio=\"0.9532374100719424\" data-w=\"278\"></section></section><section style=\"height: 1px;width: 50%;border-top: 1px solid #205ad7;box-sizing:border-box;max-width:50% !important;\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.gif"
+  ]
+}

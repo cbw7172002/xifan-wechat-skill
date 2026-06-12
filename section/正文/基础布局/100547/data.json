@@ -1,0 +1,5 @@
+{
+  "style_name": "滑动布局",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"100547\"><section style=\"overflow-x: auto; display: inline-block; width: 100%; background-color: rgba(0, 0, 0, 0); background-repeat: no-repeat; background-size: cover; background-position: center center; max-width: 100% !important;box-sizing:border-box;\" data-role=\"scroll-layout\" class=\"scrollActive\"><section data-role=\"scroll-inner\" style=\"overflow: hidden; width: 100%; display: flex; flex-flow: row nowrap; max-width: 100% !important;box-sizing:border-box;\"><section data-role=\"scroll-item\" style=\"display: inline-block;vertical-align: middle;width: 100%;max-width: 100% !important;box-sizing:border-box;\" class=\"\"><p style=\"vertical-align:inherit;text-align:center;\" align=\"center\">滑动布局</p><p>滑动布局支持创建多屏左右或上下滑动效果，具体操作可查看使用帮助</p></section></section></section></section>",
+  "asset": []
+}

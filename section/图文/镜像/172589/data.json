@@ -1,0 +1,9 @@
+{
+  "style_name": "520双图粉色清新样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"172589\"><section data-op=\"division\" style=\"margin: 10px auto; display: flex; justify-content: space-between; align-items: center;\"><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"background: linear-gradient(165deg,#eedcff,#ffeed4,#ff899f);box-shadow: #fde6ed 2px 2px 5px,#fde6ed -2px -2px 5px,#fde6ed  0px 0px 3px;padding: 8px;box-sizing:border-box;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.3346303501945525\" data-w=\"257\"></section></section></section><section style=\"width: 48%;display: flex;flex-direction: column;box-sizing:border-box;max-width:48% !important;\"><section class=\"assistant\" style=\"width: 35px;margin-left: auto;margin-right: auto;margin-bottom: -13px;z-index: 3;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.8723098995695839\" data-w=\"697\"></section><section style=\"background-color: #ffffff;box-shadow: #fde6ed 2px 2px 5px,#fde6ed -2px -2px 5px,#fde6ed  0px 0px 3px;padding: 8px;box-sizing:border-box;\"><section style=\"width: 100%;margin: 0 3px;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-ratio=\"1\" data-w=\"262\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png"
+  ]
+}

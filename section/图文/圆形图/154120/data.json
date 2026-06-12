@@ -1,0 +1,8 @@
+{
+  "style_name": "年货节四字标题简约古风金色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"154120\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\" class=\"\"><section><section class=\"assistant\" style=\"width: 35px;margin-bottom: -14px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.5681063122923588\" data-w=\"301\"></section><section style=\"border: 2px solid #dd362d;border-radius: 100%;background: linear-gradient(to bottom,#ffd884,#fff3c5);width: 69px;height: 69px;display: flex;justify-content: center;align-items: center;box-sizing:border-box;\" class=\"\"><section><section style=\"font-size: 16px; color: rgb(221, 54, 45); text-align: center; line-height: 1.3;\" class=\"\"><strong class=\"135brush\" data-brushtype=\"text\">爆款</strong></section><section style=\"font-size: 16px; color: rgb(221, 54, 45); text-align: center; line-height: 1.3;\" class=\"\"><strong class=\"135brush\" data-brushtype=\"text\">推荐</strong></section></section></section><section class=\"assistant\" style=\"width: 35px;margin-left: auto;margin-top: -20px;box-sizing:border-box;transform: rotateY(180deg);-webkit-transform: rotateY(180deg);-moz-transform: rotateY(180deg);-o-transform: rotateY(180deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.5681063122923588\" data-w=\"301\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

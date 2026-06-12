@@ -1,0 +1,9 @@
+{
+  "style_name": "乐享亲子时光可爱简约双图",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"115531\"><section style=\"margin: 20px auto;\"><section style=\"width: 85%;box-shadow: 6px -6px 0 0 #e4f7ff;box-sizing:border-box;max-width:85% !important;\" data-width=\"85%\" class=\"\"><img style=\"vertical-align:inherit;width: 100%; display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-width=\"100%\" data-ratio=\"0.6331444759206799\" data-w=\"1080\"></section><section style=\"display: flex;justify-content: flex-end;margin: -70px 20px 0 0;\"><section style=\"border: 3px solid #fff;width: 35%;box-sizing:border-box;max-width:35% !important;transform: rotate(15deg);-webkit-transform: rotate(15deg);-moz-transform: rotate(15deg);-o-transform: rotate(15deg);\" data-width=\"35%\"><section style=\"max-width: 100% !important;width: 100%;box-sizing:border-box;\" data-width=\"100%\"><img style=\"vertical-align:inherit;width: 100%; display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-width=\"100%\" data-ratio=\"1.10431654676259\" data-w=\"880\"></section></section></section><section style=\"display: flex;justify-content: flex-start;align-items: center;margin: -25px 0 30px 0;\"><section class=\"assistant\" style=\"width: 100px; height: auto;box-sizing:border-box;\" width=\"100px\" data-width=\"100px\"><img class=\"assistant\" style=\"vertical-align:inherit;width: 100%; display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-width=\"100%\" title=\"线条-粉色2拷贝.png\" alt=\"\" data-ratio=\"0.23119777158774374\" data-w=\"359\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png"
+  ]
+}

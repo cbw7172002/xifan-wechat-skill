@@ -1,0 +1,9 @@
+{
+  "style_name": "简约冬日可爱粉色小花花引导关注",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"108232\"><section style=\"text-align: center;margin: 10px auto;\"><section style=\"display: flex;align-items: center;\"><section class=\"assistant\" style=\"box-sizing:border-box;width: 33px;flex-shrink: 0;margin-right: -20px;transform: rotate(0deg);\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0001.jpg\" data-ratio=\"1.1022727272727273\" data-w=\"176\"></section><section class=\"assistant\" style=\"box-sizing:border-box;width: 27px;flex-shrink: 0;margin-right: -7px;\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0002.jpg\" data-ratio=\"1.5128205128205128\" data-w=\"39\"></section><section class=\"135brush\" data-brushtype=\"text\" style=\"font-size: 14px;letter-spacing: 1.5px;color: #74b0f0;margin-right: 20px;\">点击蓝字，关注我们</section><section class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;width: 100%;flex: 1;\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0003.jpg\" data-ratio=\"0.06435643564356436\" data-w=\"202\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.jpg",
+    "asset/0002.jpg",
+    "asset/0003.jpg"
+  ]
+}

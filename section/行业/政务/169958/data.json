@@ -1,0 +1,7 @@
+{
+  "style_name": "全国会议图片标题党政红色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"169958\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\" class=\"\"><section style=\"display: flex;flex-direction: column;\" class=\"\"><section class=\"assistant\" style=\"width: 50px;margin-bottom: -32px;z-index: 3;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block; vertical-align: baseline; margin-left: 5px;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.9452449567723343\" data-w=\"347\"></section><section style=\"margin-left: 30px;z-index: 1;\"><section style=\"width: 50%;height: 4px;background: linear-gradient(to right,#febc57,#ffffff);box-sizing:border-box;max-width:50% !important;\"></section><section style=\"background: linear-gradient(to left,#ff694a,#de1b10);padding: 10px 40px;-webkit-clip-path: polygon(0 0,100% 0,94% 100%,0 100%);box-sizing:border-box;\" class=\"\"><section style=\"font-size: 16px;color: #ffffff;text-align: center;\" class=\"\"><strong class=\"135brush\" data-brushtype=\"text\">聚焦重点 共启新程</strong></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "style_name": "中秋节单图简约古风黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"147936\"><section style=\"margin: 10px auto; display: flex; flex-direction: column;\"><section class=\"assistant\" style=\"width: 106px;margin-left: auto;margin-bottom: -70px;z-index: 5;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"0.7414634146341463\" data-w=\"410\"></section><section class=\"135bg\" style=\"width: 90%;background-image: url(https://bcn.135editor.com/files/images/editor_styles/8433025d879fe9f07bbeadb6c1a494a0.png);background-repeat: no-repeat;background-size: 100%;background-position: center center;margin: 0 auto 15px;box-sizing:border-box;max-width:90% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.9143302180685359\" data-w=\"642\"></section><section class=\"assistant\" style=\"width: 100px;margin-top: -88px;z-index: 5;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.gif\" data-ratio=\"0.7986348122866894\" data-w=\"293\"></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.png",
+    "asset/0003.gif"
+  ]
+}

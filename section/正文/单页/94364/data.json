@@ -1,0 +1,9 @@
+{
+  "style_name": "多图三图卡片纯图片",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"94364\"><section style=\"width: 95%; padding: 1.5em 0px; margin: 0px auto;box-sizing:border-box;max-width:95% !important;\"><section style=\"background:url(https://bdn.135editor.com/files/images/editor_styles/d1b4cf09a6d597a52535f1dff3045718.jpg) repeat-y;background-size:100% ;background-position:0px 100% ;box-shadow:0px 0px 12px #e4e2e2;\"><section style=\"padding:0.6em;box-sizing:border-box;\" class=\"\"><section style=\"width:100%;box-sizing:border-box;max-width:100% !important;\"><section style=\"width:100%;box-sizing:border-box;max-width:100% !important;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.jpg\" data-ratio=\"0.635890767230169\" data-w=\"618\"></section></section><section style=\"display: flex;justify-content:space-between;align-items: center;margin-top: 2%;\"><section style=\"width:49%;box-sizing:border-box;max-width:49% !important;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.jpg\" data-ratio=\"0.7984084880636605\" data-w=\"300\"></section><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\"><section style=\"width:100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.jpg\" data-ratio=\"0.7984084880636605\" data-w=\"300\"></section></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.jpg",
+    "asset/0002.jpg",
+    "asset/0003.jpg"
+  ]
+}

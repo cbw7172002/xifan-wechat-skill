@@ -1,0 +1,8 @@
+{
+  "style_name": "中秋节阖家团圆古风基础引导",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"132680\"><section style=\"margin: 10px auto; padding: 0px 5px 5px 0px; box-sizing: border-box;\"><section style=\"background-color: #fffaf2;\"><section style=\"border: 1px solid #fba022;box-sizing:border-box;display: flex;flex-direction: column;transform:    translate(4px,4px);-webkit-transform:    translate(4px,4px);-moz-transform:    translate(4px,4px);-o-transform:    translate(4px,4px);\"><section style=\"margin: 0 0 -27px;padding: 0 0 0 10px;box-sizing:border-box;\"><section class=\"assistant\" style=\"width: 15px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:inherit;box-sizing:border-box;max-width: 100% !important;\" src=\"asset/0001.png\" draggable=\"false\" data-ratio=\"1.7741935483870968\" data-w=\"31\"></section></section><section style=\"font-size: 16px;color: #895818;text-align: center;padding: 7px 10px;box-sizing:border-box;z-index: 9;\" class=\"\"><span class=\"135brush\" data-brushtype=\"text\">三连一下，收看更多中秋内容</span></section><section style=\"display: flex;align-items: flex-end;justify-content: flex-end;padding: 0 5px 5px 0;margin: -14px 0 0;box-sizing:border-box;\"><section class=\"assistant\" style=\"width: 90px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:inherit;box-sizing:border-box;max-width: 100% !important;\" src=\"asset/0002.png\" draggable=\"false\" data-ratio=\"0.15492957746478872\" data-w=\"142\"></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

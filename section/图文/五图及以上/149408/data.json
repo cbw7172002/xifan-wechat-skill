@@ -1,0 +1,11 @@
+{
+  "style_name": "五图品字形排列",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"149408\"><section class=\"_135editor\"><section data-op=\"division\" style=\"width: 100%; padding: 10px 0px;max-width:100% !important;box-sizing:border-box;\"><section style=\"width: 100%;margin-bottom:5px;max-width:100% !important;box-sizing:border-box;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" draggable=\"false\" data-ratio=\"0.4683333333333333\" data-w=\"600\"></section><section style=\"margin-top:5px; display: flex;justify-content: center;-webkit-justify-content: center;display: -webkit-flex;\"><section style=\"width: 100%;margin-right: 5px;max-width:100% !important;box-sizing:border-box;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" draggable=\"false\" data-ratio=\"0.6827794561933535\" data-w=\"331\"></section><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" draggable=\"false\" data-ratio=\"0.6859205776173285\" data-w=\"277\"></section></section><section style=\"margin-top:5px; display: flex;justify-content: center;-webkit-justify-content: center;display: -webkit-flex;\"><section style=\"width: 100%;margin-right: 5px;max-width:100% !important;box-sizing:border-box;\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" draggable=\"false\" data-ratio=\"0.6827794561933535\" data-w=\"331\"></section><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" draggable=\"false\" data-ratio=\"0.6859205776173285\" data-w=\"277\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png",
+    "asset/0004.png",
+    "asset/0005.png"
+  ]
+}

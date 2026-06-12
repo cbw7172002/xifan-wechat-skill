@@ -1,0 +1,8 @@
+{
+  "style_name": "六一儿童节END结束卡通粉色黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"172988\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section style=\"display: flex;justify-content: center;align-items: center;\"><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 24px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.0251046025104602\" data-w=\"239\"></section></section><section style=\"background-color: #fff3c6;padding: 4px;border-radius: 25px;margin: 0 5px;box-sizing:border-box;\"><section style=\"background-color: #f27a7d;border-radius: 25px;padding: 8px 21px;margin: 0 4px;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #ffffff;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">END</strong></section></section></section><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 24px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.0251046025104602\" data-w=\"239\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.gif"
+  ]
+}

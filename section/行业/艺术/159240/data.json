@@ -1,0 +1,8 @@
+{
+  "style_name": "国际博物馆日图片标题古风棕色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"159240\"><section style=\"margin: 10px auto; display: flex; justify-content: flex-start;\" class=\"\"><section style=\"display: flex;align-items: flex-end;\"><section style=\"flex-shrink: 0;margin-right: -27px;z-index: 4;\"><section class=\"assistant\" style=\"width: 30px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.4377162629757785\" data-w=\"1156\"></section></section><section style=\"display: flex;flex-direction: column;\" class=\"\"><section class=\"assistant\" style=\"width: 80px;margin-left: auto;margin-bottom: -20px;margin-right: -24px;z-index: 4;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.4308390022675737\" data-w=\"441\"></section><section class=\"135bg\" style=\"background: url(&quot;https://bcn.135editor.com/files/images/editor_styles/89fcdf2df594fb25223b4fd82c965f90.png&quot;) center center / 100% 100% no-repeat; padding: 9px 30px 9px 50px; box-sizing: border-box;\"><section style=\"font-size: 16px;color: #aa351e;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">博物馆之约</strong></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "style_name": "简约橙色动态色块引导阅读原文",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"96044\"><section style=\"display: flex;justify-content: flex-start;align-items: center;padding:1em 0px;\"><section style=\"width:1.6em;transform: rotate(0deg);\"><img class=\"assistant\" data-ipos=\"left-center\" data-ishape=\"square\" src=\"asset/0001.jpg\" style=\"width:100%;vertical-align:middle;\" data-width=\"100%\" data-ratio=\"1.125\"></section><section style=\"display: inline-block;margin-top:4px;\"><section class=\"135brush\" data-brushtype=\"text\" style=\"color:#eba55e;letter-spacing:1.5px;text-align:justify;\">戳“阅读原文”我们一起进步</section></section></section></section>",
+  "asset": [
+    "asset/0001.jpg"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "style_name": "圣诞节单图卡通绿色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"167449\"><section style=\"margin: 10px auto;\"><section class=\"assistant\" style=\"width: 25px;margin-left: 15px;margin-bottom: -10px;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"0.9788732394366197\" data-w=\"284\"></section><section style=\"background-color: #73946e;border-radius: 10px;padding: 10px;box-sizing:border-box;\"><section style=\"background-color: #ffffff;padding: 4px;border-radius: 10px;box-sizing:border-box;\"><section style=\"width: 100%;border-radius: 10px;overflow: hidden;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.6729166666666667\" data-w=\"480\"></section></section></section><section class=\"assistant\" style=\"width: 45px;margin-left: auto;margin-top: -40px;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.gif\" data-ratio=\"1.1691648822269807\" data-w=\"467\"></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.png",
+    "asset/0003.gif"
+  ]
+}

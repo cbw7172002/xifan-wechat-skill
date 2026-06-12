@@ -1,0 +1,9 @@
+{
+  "style_name": "地球一小时双图简约绿色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"170934\"><section data-op=\"division\" style=\"margin: 10px auto; display: flex; justify-content: space-between; align-items: flex-end;\"><section style=\"width: 53%;box-sizing:border-box;max-width:53% !important;\"><section style=\"background-color: #ffffff;box-shadow: #dbdbdb 1px 2px 2px,#dbdbdb 0px 0px 3px;padding: 8px;margin: 0 3px;box-sizing:border-box;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.2692307692307692\" data-w=\"260\"></section></section><section class=\"assistant\" style=\"width: 26px;margin-left: 25px;margin-bottom: -15px;margin-top: -14px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.0186915887850467\" data-w=\"107\"></section></section><section style=\"width: 44%;box-sizing:border-box;max-width:44% !important;\"><section style=\"font-size: 16px;color: #373737;text-align: center;padding: 0 5px;box-sizing:border-box;\"><strong class=\"135brush\" data-brushtype=\"text\">地球一小时</strong></section><section style=\"background: linear-gradient(to right,#00c561,#00c4f4);padding: 7px;margin-top: 10px;box-sizing:border-box;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-ratio=\"1.2142857142857142\" data-w=\"196\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png"
+  ]
+}

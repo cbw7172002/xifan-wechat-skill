@@ -1,0 +1,8 @@
+{
+  "style_name": "夏季通用单图蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"173170\"><section style=\"margin: 10px auto;\"><section class=\"assistant\" style=\"width: 56px;margin-left: auto;margin-bottom: -15px;margin-right: 3px;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"0.5661538461538461\" data-w=\"650\"></section><section style=\"padding: 8px;background: linear-gradient(to bottom,#ffffff,#fffbeb);border: 1px solid #d3f4bc;box-sizing:border-box;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.7012195121951219\" data-w=\"492\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.png"
+  ]
+}

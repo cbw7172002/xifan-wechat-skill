@@ -1,0 +1,9 @@
+{
+  "style_name": "平安夜圣诞节简约双图",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"121158\"><section data-op=\"division\" style=\"margin: 10px auto; display: flex; justify-content: space-between; align-items: flex-end;\"><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section class=\"assistant\" style=\"width: 65px;margin: 0 auto -2px;box-sizing:border-box;\"><img class=\"assistant\" style=\"vertical-align:inherit;width: 100%; display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.4083333333333333\" data-w=\"120\"></section><section style=\"background-color: #f1e2c5;padding: 5px;border-radius: 6px;box-sizing:border-box;\"><section style=\"max-width: 100% !important;width: 100%;box-sizing:border-box;\" class=\"\"><img data-division=\"0,0.22,0.48,0.78\" style=\"vertical-align:inherit;width: 100%; display: block;border-radius: 6px;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.jpg\" data-ratio=\"1.0796915167095116\" data-w=\"234\"></section></section></section><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"max-width: 100% !important;width: 100%;box-sizing:border-box;\" class=\"\"><img data-division=\"0.48,0,0.48,1\" style=\"vertical-align:inherit;width: 100%; display: block;border-radius: 6px;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.jpg\" data-ratio=\"1.3583959899749374\" data-w=\"262\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.jpg",
+    "asset/0003.jpg"
+  ]
+}

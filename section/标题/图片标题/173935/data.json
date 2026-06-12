@@ -1,0 +1,8 @@
+{
+  "style_name": "父亲节图片标题简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"173935\"><section style=\"margin: 10px auto; display: flex; justify-content: center; padding-top: 15px;box-sizing:border-box;\"><section><section class=\"135bg\" style=\"padding: 5px 25px;background: url(https://bcn.135editor.com/files/images/editor_styles/6ff949c951d02123307768ef319c87d8.png) no-repeat center center,#e1eaf6;background-size: auto;margin: 0 20px;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #1c5483;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">感恩父亲节</strong></section></section><section class=\"assistant\" style=\"width: 30px;margin-top: -47px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.6377649325626205\" data-w=\"519\"></section><section class=\"assistant\" style=\"width: 75px;margin-left: auto;margin-top: -14px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.gif\" data-ratio=\"0.3709981167608286\" data-w=\"531\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.gif"
+  ]
+}

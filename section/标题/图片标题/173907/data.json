@@ -1,0 +1,8 @@
+{
+  "style_name": "父亲节图片标题简约橘色蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"173907\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section style=\"display: flex;flex-direction: column;\"><section style=\"background-color: #fef8f1; margin: 0 5px;border-top: 4px solid #ffe0bd;z-index: 2;box-sizing:border-box;\"><section style=\"background-image: linear-gradient(#ffe0bd 0px, transparent 1px),linear-gradient(90deg, #ffe0bd 0px, transparent 1px);padding: 10px 25px;background-size: 10px 10px;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #187390;text-align: center;padding: 0 10px;box-sizing:border-box;\"><strong class=\"135brush\" data-brushtype=\"text\">感谢您陪我长大</strong></section></section></section><section class=\"assistant\" style=\"width: 35px;margin-left: auto;margin-top: -7px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.28052805280528054\" data-w=\"303\"></section><section class=\"assistant\" style=\"width: 32px;margin-top: -56px;z-index: 3;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.6701388888888888\" data-w=\"864\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

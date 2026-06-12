@@ -1,0 +1,5 @@
+{
+  "style_name": "音视频极简通用样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"162759\"><section data-role=\"paragraph\" class=\"_135editor\"><section style=\"margin-bottom:0px;line-height:0;\" class=\"\"><iframe data-src=\"https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;action=mpvideo&amp;auto=0&amp;vid=wxv_4110835538377277442\" data-mpvid=\"wxv_4110835538377277442\" data-vidtype=\"2\" data-cover=\"http%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FvnT4hbaLoX4Pv9JUqhVfX8lQGoDDLCbweo26ib8lrRExFicXcJZGUbNRfyykX0nmH8yxSw5FiaOT6eETicTowhzAibw%2F0%3Fwx_fmt%3Djpeg\" data-ratio=\"0.5625\" data-w=\"720\" class=\"video_iframe rich_pages\" style=\"border: 0;/* min-height: 230px; */max-width:100%;max-width:100%;\"></iframe></section><section class=\"135brush\" data-brushtype=\"text\" style=\"font-size: 14px; letter-spacing: 1.5px; color: #333333; text-align: center;margin-top:10px;\">点击查看视频</section></section></section>",
+  "asset": []
+}

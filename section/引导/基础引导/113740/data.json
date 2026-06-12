@@ -1,0 +1,8 @@
+{
+  "style_name": "简约蓝色校园青春毕业季图片标题",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"113740\"><section style=\"margin: 20px auto;\"><section style=\"display: flex;justify-content: center;\"><section><section style=\"display: flex;justify-content: center;align-items: flex-end;\"><section class=\"assistant\" style=\"width: 35px;box-sizing:border-box;\"><img class=\"assistant\" style=\"vertical-align:inherit;width: 100%; display: block;box-sizing:border-box;max-width: 100% !important;transform:  rotateY(180deg);-webkit-transform:  rotateY(180deg);-moz-transform:  rotateY(180deg);-o-transform:  rotateY(180deg);\" src=\"asset/0001.png\" data-ratio=\"0.7727272727272727\" data-w=\"66\"></section><section style=\"font-size: 16px;color: #448ae0;\"><span class=\"135brush\" data-brushtype=\"text\">青春不散场，毕业不迷茫！</span></section><section><section class=\"assistant\" style=\"width: 10px;height: 10px;background-color: #fbb77a;border-radius: 100%;box-sizing:border-box;\"></section></section></section><section style=\"width: 58%;margin: auto;padding-left: 10px;box-sizing:border-box;max-width: 58% !important;\"><section class=\"assistant\" style=\"max-width: 100% !important;width: 100%;box-sizing:border-box;\"><img class=\"assistant\" style=\"vertical-align:inherit;width: 100%; display: block;box-sizing:border-box;max-width: 100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.06775700934579439\" data-w=\"428\"></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "style_name": "手帐风简约小图标",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"111387\"><section style=\"margin: 20px auto;\"><section style=\"display: flex;justify-content: center;align-items: center;\"><section class=\"assistant\" style=\"box-sizing:border-box;width: 55px;margin: 0 -10px -10px 0;\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0001.jpg\" data-ratio=\"0.27835051546391754\" data-w=\"97\"></section><section class=\"assistant\" style=\"box-sizing:border-box;width: 40px;\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0002.gif\" data-ratio=\"1.0232558139534884\" data-w=\"43\"></section><section class=\"assistant\" style=\"box-sizing:border-box;width: 55px;margin: -10px 0 0 -10px;\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"https://image2.135editor.com/cache/remote/aHR0cHM6Ly9tbWJpei5xbG9nby5jbi9tbWJpel9wbmcvdm5UNGhiYUxvWDZIWkQxZXFvRmljVXdwR3RPSklNamNzR21BakZteDVCWmFXVm5KU1JvaWM3Sk0wY2VwcFlWRjVjM2pKUkdJM0JzTGF6VGwwRUxoZVZqdy8wP3d4X2ZtdD1wbmc=\" data-ratio=\"0.18478260869565216\" data-w=\"92\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.jpg",
+    "asset/0002.gif"
+  ]
+}

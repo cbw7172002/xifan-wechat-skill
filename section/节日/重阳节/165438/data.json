@@ -1,0 +1,8 @@
+{
+  "style_name": "九月九重阳节上下图文简约红棕色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"165438\"><section style=\"margin: 10px auto;\"><section style=\"border: 1px solid #ffd18e;padding: 10px;box-sizing:border-box;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.6585858585858586\" data-w=\"495\"></section></section><section class=\"assistant\" style=\"width: 50px;margin-left: auto;margin-top: -23px;margin-right: 20px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.gif\" data-ratio=\"0.7468643101482326\" data-w=\"877\"></section><section style=\" display: flex;justify-content: center;\"><section><section style=\"font-size: 16px;color: #d34a00;text-align: center;padding: 0 10px; ;box-sizing:border-box;\"><strong class=\"135brush\" data-brushtype=\"text\">重阳敬老 情暖金秋</strong></section><section style=\"width: 100%;height: 3px;background-color: #ffbc5c;box-sizing:border-box;max-width:100% !important;\"></section></section></section><section data-autoskip=\"1\" class=\"135brush\" style=\"text-align: justify;line-height:1.75em;letter-spacing: 1.5px;font-size:14px;color:#333333;background-color: transparent;padding-top: 10px;box-sizing:border-box;\"><p>我们迎来了承载着千年传统与温情的人间佳节——重阳。这个古老而美好的日子，总在不经意间唤起我们心底对自然的亲近、对亲情的眷恋，以及对生命美好的深深祈愿。</p></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.gif"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "style_name": "圣诞节图片标题卡通绿色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"167471\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section><section class=\"assistant\" style=\"width: 46px;margin: 0 auto -15px;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"0.8728571428571429\" data-w=\"700\"></section><section style=\"display: flex;justify-content: center;align-items: center;\"><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 25px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.gif\" data-ratio=\"0.9788732394366197\" data-w=\"284\"></section></section><section class=\"135bg\" style=\"background: url(https://bcn.135editor.com/files/images/editor_styles/923eb100bd726a79f3e110cd5e2be2a9.png) no-repeat center center;background-size: 100% 100%;padding: 8px 30px 8px;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #ffffff;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">圣诞节快乐</strong></section></section><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 25px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.gif\" data-ratio=\"0.9788732394366197\" data-w=\"284\"></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.gif",
+    "asset/0003.gif"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "style_name": "世界社会工作日双图简约黄色红色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"156821\"><section style=\"margin: 10px auto;\"><section data-op=\"division\" style=\"display: flex;justify-content: space-between;\"><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.228\" data-w=\"250\"></section><section style=\"width: 60%;height: 3px;background-color: #ffc053;margin-left: 10px;box-sizing:border-box;max-width:60% !important;\"></section></section><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.228\" data-w=\"250\"></section><section style=\"width: 60%;height: 3px;background-color: #ffc053;margin-right: 10px;margin-left: auto;box-sizing:border-box;max-width:60% !important;\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "style_name": "降温提醒底色标题简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"166208\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section><section style=\"width: 26px;height: 26px;background-color: #f3b261;margin-left: auto;margin-bottom: -23px;box-sizing:border-box;\"></section><section style=\"background-color: #ffffff;padding: 3px;border-radius: 8px;margin: 0 3px;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"><section style=\"background-color: #2e407b;border-radius: 6px;padding: 10px 20px; ;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #ffffff;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">强降温蓝色预警！</strong></section></section></section><section style=\"width: 26px;height: 26px;background-color: #f3b261;/* margin-left: auto; */margin-top: -23px;box-sizing:border-box;\"></section></section></section></section>",
+  "asset": []
+}

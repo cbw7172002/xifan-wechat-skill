@@ -1,0 +1,8 @@
+{
+  "style_name": "平安夜圣诞节简约底色标题",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"121151\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section><section style=\"display: flex;align-items: center;justify-content: center;\"><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"box-sizing:border-box;width: 27px;\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0001.gif\" data-ratio=\"1.336283185840708\" data-w=\"113\"></section></section><section style=\"font-size: 16px;color: #ffffff;text-align: center;padding: 8px 24px;border-radius: 6px;background-color: #d52c21;letter-spacing: 1.5px;\"><strong class=\"135brush\" data-brushtype=\"text\">礼遇圣诞</strong></section><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"box-sizing:border-box;width: 27px;\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0001.gif\" data-ratio=\"1.336283185840708\" data-w=\"113\"></section></section></section><section style=\"font-size: 16px;color: #e7d6a8;text-align: center;letter-spacing: 1.5px;line-height: 1.75em;\"><strong class=\"135brush\" data-brushtype=\"text\">· MERRY &nbsp;CHRISTMAS ·</strong></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.gif"
+  ]
+}

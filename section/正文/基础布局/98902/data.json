@@ -1,0 +1,5 @@
+{
+  "style_name": "一行一个基础布局",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"98902\"><section data-role=\"layout\" style=\"flex-flow: row nowrap; display: flex; justify-content: center;\"><section data-role=\"layout\" style=\"box-sizing:border-box;display:inline-block;width: 100%;\"><section data-role=\"layout-wrap\"></section></section></section></section>",
+  "asset": []
+}

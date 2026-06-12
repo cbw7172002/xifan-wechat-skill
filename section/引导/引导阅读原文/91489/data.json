@@ -1,0 +1,5 @@
+{
+  "style_name": "简约阅读原文边框引导阅读原文",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"91489\"><section data-role=\"paragraph\" class=\"_135editor\" style=\"border: 0px none; padding: 0px;box-sizing:border-box;\"><section style=\"padding: 10px;box-sizing:border-box;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><section style=\"display: inline-block;width: auto;box-sizing:border-box;\"><section style=\"display: inline-block;width: auto;min-width: 150px;text-align: left; border-bottom: 1px solid #85e1ff;line-height: 25px;box-sizing:border-box;\" class=\"135brush\" data-brushtype=\"text\"><p style=\"vertical-align:inherit;margin: 0\">点击<span style=\"color: #85e1ff;padding-left: 10px\">\"阅读原文\"</span></p></section><section style=\"display: block;width: 0;height: 0;border-left: 8px solid transparent;\n\t\t\tborder-right: 4px solid transparent;border-top:12px solid #85e1ff;box-sizing:border-box;\"></section></section></section></section></section></section>",
+  "asset": []
+}

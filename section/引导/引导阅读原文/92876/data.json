@@ -1,0 +1,5 @@
+{
+  "style_name": "简约居左对话框标题",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"92876\"><section style=\"width:100%; text-align:left;\" data-width=\"100%\"><section style=\"display:inline-block;\"><section style=\"height:45px;padding:10px 25px;line-height:11px; background-image:url(https://image2.135editor.com/cache/remote/aHR0cHM6Ly9tbWJpei5xbG9nby5jbi9tbWJpel9wbmcvWVV5WjdBT0wzb25lNDFJNmdxRDJGdGxKWDJibktRdW5XMEpzSXoybUY4ampsQ1JSWjhrN2N0SEpGOG1tVTc4S2RpYmJtQzFqZ3RTOTRGaWJZc2lidzlidVEvMA==); background-repeat:no-repeat; text-align: center;background-size:100% 100%; color:#333; font-size:14px;letter-spacing: 2px;\" class=\"135brush\" data-brushtype=\"text\">点击这里阅读原文</section></section></section></section>",
+  "asset": []
+}

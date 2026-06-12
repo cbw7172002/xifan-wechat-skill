@@ -1,0 +1,7 @@
+{
+  "style_name": "线条文艺上下图文布局",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"90991\"><section style=\"padding: 10px;box-sizing:border-box;\"><section style=\"width:100%;box-sizing:border-box;max-width:100% !important;\"><section style=\"width:80px; border-bottom:solid 5px #333;box-sizing:border-box;\"></section></section><section style=\"width:100%; font-size:14px; margin-top:20px; word-wrap:break-word;box-sizing:border-box;max-width:100% !important;\" class=\"135brush\"><p>每个人都有潜在的能量，只是很容易被习惯所掩盖，被时间所迷离，被惰性所消磨。</p></section><section style=\"width:100%; text-align:center; margin-top:40px;box-sizing:border-box;max-width:100% !important;\"><img style=\"width:100%;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.jpg\" data-ratio=\"1.378545006165228\" data-w=\"483\"></section></section></section>",
+  "asset": [
+    "asset/0001.jpg"
+  ]
+}

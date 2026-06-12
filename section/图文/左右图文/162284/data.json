@@ -1,0 +1,8 @@
+{
+  "style_name": "夏日音乐节左右图文简约粉色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"162284\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section style=\"width: 60%;box-sizing:border-box;max-width:60% !important;\"><section style=\"border-radius: 100%;background-color: #eff9ff;padding: 5px;box-sizing:border-box;\"><section style=\"width: 100%;border-radius: 100%;overflow: hidden;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1\" data-w=\"340\"></section></section></section><section style=\"width: 50%;z-index: 3;margin-left: -10.1%;box-sizing:border-box;max-width:50% !important;\"><section class=\"assistant\" style=\"width: 70px;margin: 10px auto;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.gif\" data-ratio=\"1.1348747591522157\" data-w=\"519\"></section><section style=\"background-color: #fe79b6;border-radius: 25px;padding: 6px 15px;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #ffffff;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">《想去海边》</strong></section></section><section style=\"font-size: 14px;color: #7d7d7d;text-align: center;\"><span class=\"135brush\" data-brushtype=\"text\">夏日入侵企划</span></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.gif"
+  ]
+}

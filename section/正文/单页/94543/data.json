@@ -1,0 +1,9 @@
+{
+  "style_name": "上下三图错位卡片纯图片",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"94543\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><section style=\"width: 80%;margin-left: 5%;box-sizing:border-box;max-width:80% !important;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.jpg\" data-ratio=\"0.5353383458646617\" data-w=\"659\"></section><section style=\"border-bottom:1px solid #acacac;box-sizing:border-box;\"></section><section style=\"width: 80%;margin-left: 15%;box-sizing:border-box;max-width:80% !important;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.jpg\" data-ratio=\"0.524812030075188\" data-w=\"668\"></section><section style=\"border-bottom:1px solid #acacac;box-sizing:border-box;\"></section><section style=\"width: 80%;margin-left:6%;box-sizing:border-box;max-width:80% !important;\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.jpg\" data-ratio=\"0.5052631578947369\" data-w=\"659\"></section></section></section>",
+  "asset": [
+    "asset/0001.jpg",
+    "asset/0002.jpg",
+    "asset/0003.jpg"
+  ]
+}

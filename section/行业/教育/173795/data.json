@@ -1,0 +1,7 @@
+{
+  "style_name": "暑期夏令营图片标题清新蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"173795\"><section style=\"margin: 10px auto; display: flex; justify-content: flex-start;\"><section style=\"display: flex;align-items: flex-end;\"><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 40px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.0255474452554745\" data-w=\"822\"></section></section><section><section style=\"text-align: justify;font-size: 16px;color: #333333;\" class=\"\"><span style=\"text-decoration-line: underline;text-decoration-style: wavy;text-decoration-thickness: 2px;background: none;text-underline-offset: 6px;text-decoration-color: #91e4c0 !important;\" class=\"135brush\" data-brushtype=\"text\"><strong class=\"135brush\" data-brushtype=\"text\">暑期成长特训营</strong></span></section><section style=\"width: 100%;height: 10px;background: linear-gradient(to right,transparent 0%,transparent 90%,#ffffff 90%,#ffffff 100%);background-size: 37px 100px;background-repeat: repeat-x;max-width:100% !important;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\" data-width=\"100%\" class=\"\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif"
+  ]
+}

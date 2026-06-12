@@ -1,0 +1,8 @@
+{
+  "style_name": "国际护士节上下图文简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"172516\"><section style=\"margin: 10px auto;\"><section style=\"width: 20px;margin-bottom: -10px;margin-left: 21px;z-index: 3;box-sizing:border-box;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 28.04 28.04\" style=\"display: block;\" xml:space=\"default\"><g id=\"图层_2\" data-name=\"图层 2\"><g id=\"图层_1-2\" data-name=\"图层 1\"><path d=\"M28,18.11H18.11V28H9.93V18.11H0V9.93H9.93V0h8.18V9.93H28Z\" style=\"fill:#ffb79e;fill-rule:evenodd\"></path></g></g></svg></section><section style=\"border: 1px solid #6fdeff;padding: 10px;margin: 0 10px;box-sizing:border-box;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.6526946107784432\" data-w=\"501\"></section><section data-autoskip=\"1\" class=\"135brush\" style=\"text-align: justify;line-height:1.75em;letter-spacing: 1.5px;font-size:14px;color:#333333;background-color: transparent;padding-top: 10px;box-sizing:border-box;\"><p>无论是疫情防控的关键时刻，还是日常医疗的平凡岗位，护理工作者始终挺身而出、无畏前行。他们舍小家、为大家，不分昼夜、坚守阵地，用坚守与奉献，书写着新时代护理人的责任与担当，让南丁格尔的星火长明不熄。</p></section></section><section class=\"assistant\" style=\"width: 30px;margin-left: auto;margin-top: -38px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.4815533980582525\" data-w=\"1545\"></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

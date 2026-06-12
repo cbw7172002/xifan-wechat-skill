@@ -1,0 +1,9 @@
+{
+  "style_name": "立冬节气三图水彩清新样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"165687\"><section data-op=\"division\" style=\"margin: 10px auto; display: flex; justify-content: center; align-items: center;\"><section style=\"width: 51%;box-sizing:border-box;max-width:51% !important;\"><section style=\"width: 100%;border-radius: 6px;overflow: hidden;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.4756554307116105\" data-w=\"267\"></section></section><section style=\"width: 64%;margin-left: -15.1%;box-sizing:border-box;max-width:64% !important;\"><section style=\"background-color: #ffffff;padding: 6px;border-radius: 6px;box-sizing:border-box;\"><section style=\"width: 100%;border-radius: 6px;overflow: hidden;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.8269230769230769\" data-w=\"312\"></section></section><section style=\"width: 68%;margin-left: auto;margin-top: 6%;box-sizing:border-box;max-width:68% !important;\"><section style=\"border: 1px solid #74aeff;border-radius: 6px;padding: 10px;background-color: #f1f7ff; ;box-sizing:border-box;\"><section style=\"width: 100%;border-radius: 6px;overflow: hidden;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-ratio=\"1\" data-w=\"186\"></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png"
+  ]
+}

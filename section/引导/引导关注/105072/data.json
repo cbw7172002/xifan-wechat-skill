@@ -1,0 +1,7 @@
+{
+  "style_name": "新拟态视觉3D设计简约圆角对称底色标题",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"105072\"><section style=\"text-align: center;margin: 10px auto;\"><section style=\"background-color: #f2f6ff;padding: 15px 0;border-radius: 20px;\"><section style=\"display: inline-block;\"><section style=\"background-color: #f2f6ff;padding: 10px 45px;border-radius: 20px;box-shadow:inset 6px 6px 8px rgba(169, 187, 223, 0.45),inset -2.5px -2.5px 5px #fff;\"><section style=\"display: flex;justify-content: center;align-items: center;\"><section class=\"135brush\" data-brushtype=\"text\" style=\"font-size: 16px;letter-spacing: 1.5px;color: #6f85ac;\">点击蓝字</section><section style=\"box-sizing:border-box;width: 18px;height: 18px;border-radius: 50%;margin: 0 15px;box-shadow: 3px 3px 4px rgba(169, 187, 223, 0.45),-2.5px -2.5px 5px #fff;\"><section style=\"display: flex;justify-content: center;margin-top: 4px;\"><section class=\"assistant\" style=\"box-sizing:border-box;width: 11px;\"><img class=\"assistant\" style=\"box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0001.png\" data-ratio=\"0.9473684210526315\" data-w=\"19\"></section></section></section><section class=\"135brush\" data-brushtype=\"text\" style=\"font-size: 16px;letter-spacing: 1.5px;color: #6f85ac;\">关注我们</section></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

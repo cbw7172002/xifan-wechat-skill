@@ -1,0 +1,7 @@
+{
+  "style_name": "食谱图片标题清新卡通黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"164660\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section><section class=\"assistant\" style=\"width: 35px;margin: 0 auto;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.8611713665943601\" data-w=\"922\"></section><section style=\"font-size: 16px;color: #fd9650;text-align: center;padding: 0 35px;box-sizing:border-box;\"><strong class=\"135brush\" data-brushtype=\"text\">一日三餐科学搭配</strong></section><section style=\"width: 155px;margin: 0 auto;box-sizing:border-box;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 288.86 25.73\" style=\"display: block;\" xml:space=\"default\"><g id=\"图层_2\" data-name=\"图层 2\"><g id=\"图层_1-2\" data-name=\"图层 1\"><path d=\"M.34,19.61s66-15.17,67-3,39,2.28,82-6.82,64-5.31,59,6.07,1,15.17,80-14.42\" style=\"fill:none;stroke:#ffd163;stroke-width:3px\"></path></g></g></svg></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

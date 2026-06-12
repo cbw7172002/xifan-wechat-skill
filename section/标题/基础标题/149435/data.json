@@ -1,0 +1,7 @@
+{
+  "style_name": "权威部门政策通知单边框线基础标题蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"149435\"><section style=\"margin: 10px auto;\"><section style=\"font-size: 16px;color: #333333;text-align: center;letter-spacing: 1.5px;\"><strong class=\"135brush\" data-brushtype=\"text\">重磅！权威部门发布年度统计报告</strong></section><section style=\"display: flex;justify-content: space-between;align-items: center;margin-top: 15px;\"><section style=\"width: 50%;border-top: 1px solid #229fff;box-sizing:border-box;max-width:50% !important;\"></section><section style=\"flex-shrink: 0;padding: 0 3px;box-sizing:border-box;\"><section class=\"assistant\" style=\"width: 35px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"0.24503311258278146\" data-w=\"151\"></section></section><section style=\"width: 50%;border-top: 1px solid #229fff;box-sizing:border-box;max-width:50% !important;\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif"
+  ]
+}

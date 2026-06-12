@@ -1,0 +1,5 @@
+{
+  "style_name": "杂志极简通用框线标题莫兰迪色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"163520\"><section style=\"margin: 10px auto;\"><section style=\"display: flex;justify-content: space-between;\"><section><section style=\"font-size: 19px;color: #1f1f1f;text-align: left; \"><strong class=\"135brush\" data-brushtype=\"text\">{杂志极简}</strong></section></section><section><section style=\"font-size: 19px;color: #1f1f1f;text-align: right; \"><strong class=\"135brush\" data-brushtype=\"text\">MAGAZINE</strong></section></section></section><section style=\"width: 100%;height: 1px;border-bottom: 1px solid #beb3a2;box-sizing:border-box;max-width:100% !important;\"></section><section style=\"width: 15%;height: 1px;border-bottom: 1px solid #beb3a2;margin-left: auto;margin-top: 5px;box-sizing:border-box;max-width:15% !important;\"></section></section></section>",
+  "asset": []
+}

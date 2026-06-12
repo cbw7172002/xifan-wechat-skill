@@ -1,0 +1,8 @@
+{
+  "style_name": "地球一小时单图简约绿色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"170938\"><section style=\"margin: 10px auto;\"><section style=\"width: 100%;height: 8px;background: linear-gradient(to right,#00c561,#00c3f4);max-width:100% !important;box-sizing:border-box;\"></section><section style=\"border: 1px solid #00c561;border-top: none;padding: 10px;box-sizing:border-box;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.6733333333333333\" data-w=\"450\"></section></section><section class=\"assistant\" style=\"width: 26px;margin-left: auto;margin-right: 30px;margin-top: -17px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.0186915887850467\" data-w=\"107\"></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "style_name": "全国会议END结束党政红色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"169937\"><section style=\"margin: 10px auto;\"><section style=\"margin: 10px auto;display: flex;justify-content: center;\"><section style=\"display: flex;justify-content: center;align-items: center;\"><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 45px;box-sizing:border-box;transform: rotateY(180deg);-webkit-transform: rotateY(180deg);-moz-transform: rotateY(180deg);-o-transform: rotateY(180deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.40425531914893614\" data-w=\"376\"></section></section><section style=\"padding: 4px;margin: 0 5px;background: linear-gradient(to right,#feba54,#ff6a4b);box-sizing:border-box;\"><section style=\"padding: 8px 25px;background-color: #fff6e7;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #dd190f;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">END</strong></section></section></section><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 45px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.40425531914893614\" data-w=\"376\"></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

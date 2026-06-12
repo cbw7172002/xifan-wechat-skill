@@ -1,0 +1,9 @@
+{
+  "style_name": "引导点赞分享引导收藏几何形状动图黄色绿色红色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"157683\"><section style=\"margin: 10px auto; display: flex; justify-content: flex-end; align-items: flex-end;\"><section><section class=\"assistant\" style=\"width: 35px;margin-bottom: 3px;margin-left: auto;margin-right: auto;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.098360655737705\" data-w=\"122\"></section><section style=\"font-size: 12px;color: #333333;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">点点赞</strong></section></section><section style=\"margin-left: 20px;\"><section class=\"assistant\" style=\"width: 35px;margin-bottom: 3px;margin-left: auto;margin-right: auto;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.gif\" data-ratio=\"1.0634920634920635\" data-w=\"126\"></section><section style=\"font-size: 12px;color: #333333;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">点分享</strong></section></section><section style=\"margin-left: 20px;\"><section class=\"assistant\" style=\"width: 35px;margin-bottom: 3px;margin-left: auto;margin-right: auto;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.gif\" data-ratio=\"1.1166666666666667\" data-w=\"120\"></section><section style=\"font-size: 12px;color: #333333;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">点喜欢</strong></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.gif",
+    "asset/0003.gif"
+  ]
+}

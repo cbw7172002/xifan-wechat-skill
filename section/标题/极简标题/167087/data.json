@@ -1,0 +1,5 @@
+{
+  "style_name": "考研考试通用主副标题简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"167087\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section><section style=\"font-size: 20px;color: #1d294b;text-align: center;  background-image: -webkit-linear-gradient(bottom, #ffffff, #c6e3fc);background-image: linear-gradient(to top, #ffffff, #c6e3fc);-webkit-background-clip: text;background-clip: text;-webkit-text-fill-color: transparent;margin-bottom: -10px;line-height: 1em;\"><strong class=\"135brush\" data-brushtype=\"text\">PRECAUTIONS</strong></section><section style=\"font-size: 16px;color: #1d294b;text-align: center; \"><strong class=\"135brush\" data-brushtype=\"text\">考前注意事项</strong></section><section style=\"width: 40%;height: 3px;border-radius: 6px;background: linear-gradient(to right,#87fff1,#abd1ff);border-radius: 25px;margin: 0px auto 0;box-sizing:border-box;max-width:40% !important;\"></section></section></section></section>",
+  "asset": []
+}

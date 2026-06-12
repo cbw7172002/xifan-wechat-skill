@@ -1,0 +1,10 @@
+{
+  "style_name": "税务退税四图简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"156481\"><section style=\"margin: 10px auto;\"><section data-op=\"division\" style=\"-webkit-clip-path: polygon(2% 0,100% 0,100% 90%,98% 100%,0 100%,0 11%);\"><section style=\"display: flex;justify-content: space-between;\"><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.7689243027888446\" data-w=\"251\"></section></section><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.7689243027888446\" data-w=\"251\"></section></section></section><section style=\"display: flex;justify-content: space-between;margin-top: 2%;\"><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-ratio=\"0.7689243027888446\" data-w=\"251\"></section></section><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0004.png\" data-ratio=\"0.7689243027888446\" data-w=\"251\"></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png",
+    "asset/0004.png"
+  ]
+}

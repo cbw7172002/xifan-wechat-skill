@@ -1,0 +1,9 @@
+{
+  "style_name": "芒种节气双图清新简约黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"173294\"><section style=\"margin: 10px auto;\"><section style=\"width: 80%;box-sizing:border-box;max-width:80% !important;\"><section style=\"background-color: #ffcc5f;padding: 5px;box-sizing:border-box;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.6930320150659134\" data-w=\"531\"></section></section></section><section class=\"assistant\" style=\"width: 55px;margin-bottom: -14px;margin-left: auto;margin-top: -25px;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.9808102345415778\" data-w=\"469\"></section><section style=\"width: 80%;margin-left: auto;box-sizing:border-box;max-width:80% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.6930320150659134\" data-w=\"531\"></section></section><section style=\"width: 100%;background: linear-gradient(to left, transparent, #fff5de);height: 40px;border-radius: 0 25px 25px 0;margin-top: -30px;border-radius: 25px 0 0 25px;box-sizing:border-box;max-width:100% !important;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png"
+  ]
+}

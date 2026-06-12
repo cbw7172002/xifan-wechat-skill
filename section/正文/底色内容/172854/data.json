@@ -1,0 +1,7 @@
+{
+  "style_name": "AI科技底色内容蓝色科技风样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"172854\"><section style=\"margin: 10px auto;\"><section style=\"background-color: #f1f8ff;padding: 25px 20px;box-sizing:border-box;\" class=\"\"><section data-autoskip=\"1\" class=\"135brush\" style=\"text-align: justify;line-height:1.75em;letter-spacing: 1.5px;font-size:14px;color:#333333;background-color: transparent;\"><p>AI科技的发展没有终点，只有不断的前行与突破。随着技术的持续迭代，它将不断突破自身的能力边界，从弱智能向强智能稳步迈进，解锁更多未被探索的科技可能。未来，AI将在更广阔的领域实现突破，在更精细的场景实现应用。</p></section></section><section style=\"display: flex;align-items: flex-end;margin-top: -45px;\" class=\"\"><section style=\"flex-shrink: 0;display: flex;align-items: flex-end;padding-right: 3px;box-sizing:border-box;\"><section style=\"width: 5px;height: 18px;background-color: #90efff;box-sizing:border-box;\"></section><section style=\"width: 5px;height: 12px;background-color: #90efff;margin-left: 3px;box-sizing:border-box;\"></section></section><section style=\"width: 100%;border-top: 1px solid #0574ff;margin-bottom: 2px;max-width:100% !important;box-sizing:border-box;\"></section><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 45px; ;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.3983333333333334\" data-w=\"600\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif"
+  ]
+}

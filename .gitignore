@@ -1,0 +1,13 @@
+# Asset images (too large for git)
+**/asset/*.jpg
+**/asset/*.jpeg
+**/asset/*.png
+**/asset/*.gif
+**/asset/*.svg
+**/asset/*.webp
+**/asset/*.bmp
+**/asset/*.ico
+
+# OS files
+.DS_Store
+Thumbs.db

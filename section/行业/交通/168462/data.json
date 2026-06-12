@@ -1,0 +1,8 @@
+{
+  "style_name": "春运底色内容简约橙色黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"168462\"><section style=\"margin: 10px auto;\"><section style=\"width: 100%;height: 3px;background-color: #f11a09;box-sizing:border-box;max-width:100% !important;\"></section><section style=\"background-color: #fffaed;margin: 4px 0;\"><section class=\"assistant\" style=\"width: 40px;margin-bottom: -20px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.8902439024390244\" data-w=\"82\"></section><section style=\"padding: 0 10px 20px;box-sizing:border-box;\"><section data-autoskip=\"1\" class=\"135brush\" style=\"text-align: justify;line-height:1.75em;letter-spacing: 1.5px;font-size:14px;color:#333333;background-color: transparent;\"><p>春潮涌动处，归心向家时。春运的脚步悄然临近，跨越山海的奔赴，只为一场阖家团圆的相聚。这趟承载着牵挂与期盼的旅途，藏着国人最朴素的情感，愿每一份归心都能顺遂无忧，在冬日里奔赴温暖，共赴马年新春之约。</p></section></section></section><section class=\"assistant\" style=\"width: 76px;margin-left: auto;margin-top: -20px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.2787878787878788\" data-w=\"495\"></section><section style=\"width: 100%;height: 3px;background-color: #f11a09;box-sizing:border-box;max-width:100% !important;\"></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

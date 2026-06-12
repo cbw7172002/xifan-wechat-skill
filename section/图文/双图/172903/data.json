@@ -1,0 +1,9 @@
+{
+  "style_name": "高考倒计时双图简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"172903\"><section style=\"margin: 10px auto;\"><section data-op=\"division\" style=\" display: flex;justify-content: center;\"><section style=\"width: 53%;box-sizing:border-box;max-width:53% !important;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.4308943089430894\" data-w=\"369\"></section></section><section style=\"width: 53%;margin-left: -6.1%;box-sizing:border-box;max-width:53% !important;\"><section class=\"assistant\" style=\"width: 40px;margin-left: auto;margin-right: auto;margin-bottom: 10px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.gif\" data-ratio=\"0.9266666666666666\" data-w=\"300\"></section><section style=\"background-color: #ffffff;padding: 5px;box-sizing:border-box;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-ratio=\"1.002967359050445\" data-w=\"337\"></section></section></section></section><section style=\"width: 100%;height: 10px;background: linear-gradient(to right,#9eceff,transparent);margin-top: -10px;max-width:100% !important;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.gif",
+    "asset/0003.png"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "style_name": "中秋节竖排标题简约古风黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"147946\"><section style=\"margin: 10px auto;\"><section class=\"assistant\" style=\"width: 140px;margin-bottom: -110px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"0.9213483146067416\" data-w=\"445\"></section><section style=\"display: flex;justify-content: flex-end;align-items: flex-start;\"><section style=\"border-left: 1px solid #ac6456;margin-right: 8px;padding: 0 3px;box-sizing:border-box;\"><section style=\"font-size: 14px;color: #ac6456;width: 14px;line-height: 1.1em;box-sizing:border-box;\"><span class=\"135brush\" data-brushtype=\"text\">云间仙籁寂无声。</span></section></section><section style=\"border-left: 1px solid #ac6456;margin-right: 8px;padding: 0 3px;box-sizing:border-box;\"><section style=\"font-size: 14px;color: #ac6456;width: 14px;line-height: 1.1em;box-sizing:border-box;\"><span class=\"135brush\" data-brushtype=\"text\">皓魄当空宝镜升，</span></section></section><section style=\"font-size: 16px;color: #7f3628;width: 16px;writing-mode: vertical-rl;vertical-align: top;line-height: 1.2em;box-sizing:border-box;\"><strong class=\"135brush\" data-brushtype=\"text\">[ 中秋 ]</strong></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif"
+  ]
+}

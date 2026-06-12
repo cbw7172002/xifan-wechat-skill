@@ -1,0 +1,9 @@
+{
+  "style_name": "全国防灾减灾日三图简约黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"159103\"><section style=\"margin: 10px auto; display: flex; flex-direction: column;\"><section style=\"width: 100%;z-index: 0;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.6168421052631579\" data-w=\"475\"></section><section style=\"display: flex;justify-content: space-between;align-items: flex-end;margin-top: -10.1%;z-index: 4;\"><section style=\"width: 45%;box-sizing:border-box;max-width:45% !important;\"><section style=\"background-color: #ffffff;padding: 10px 10px 0 0;box-sizing:border-box;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1\" data-w=\"214\"></section></section></section><section style=\"width: 52%;/* margin-left: -10.1%; */;box-sizing:border-box;max-width:52% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-ratio=\"0.616\" data-w=\"250\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png"
+  ]
+}

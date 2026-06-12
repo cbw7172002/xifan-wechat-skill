@@ -1,0 +1,8 @@
+{
+  "style_name": "五一出游单图绿色黄色清新样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"171644\"><section style=\"margin: 10px auto;\"><section style=\"background-color: #7bc63d;padding: 6px;border-radius: 4px;box-sizing:border-box;\"><section style=\"width: 100%; border-radius: 4px;overflow: hidden;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.6084977238239757\" data-w=\"659\"></section></section><section style=\"display: flex;\"><section style=\"flex-shrink: 0;\"><section class=\"assistant\" style=\"width: 56px;margin-top: -20px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.gif\" data-ratio=\"0.732\" data-w=\"500\"></section></section><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 628.08 36.03\" style=\"display: block;\" xml:space=\"default\"><g id=\"图层_2\" data-name=\"图层 2\"><g id=\"图层_1-2\" data-name=\"图层 1\"><path d=\"M.36,30.57s235.17-57.4,213.13-10.88S363-13.91,627.93,12.77\" style=\"fill:none;stroke:#ffdc39;stroke-width:3px;stroke-dasharray:12,6\"></path></g></g></svg></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.gif"
+  ]
+}

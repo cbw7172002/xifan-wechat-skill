@@ -1,0 +1,8 @@
+{
+  "style_name": "惊蛰节气双图清新绿色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"169686\"><section data-op=\"division\" style=\"margin: 10px auto;\"><section style=\"width: 100%;border-radius: 0 12em 12em 0;overflow: hidden;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.525\" data-w=\"520\"></section><section style=\"width: 100%;margin-top: 8px;border-radius: 12em 0 0 12em;overflow: hidden;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.525\" data-w=\"520\"></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

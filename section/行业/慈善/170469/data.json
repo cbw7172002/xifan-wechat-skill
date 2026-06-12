@@ -1,0 +1,8 @@
+{
+  "style_name": "世界社工日双图简约红色黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"170469\"><section data-op=\"division\" style=\"margin: 10px auto;\" class=\"\"><section style=\"display: flex;justify-content: space-between;\" class=\"\"><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\" data-width=\"49%\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\" data-width=\"100%\" class=\"\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-width=\"100%\" draggable=\"false\" data-ratio=\"1.2658227848101267\" data-w=\"711\"></section></section><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\" data-width=\"49%\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\" data-width=\"100%\" class=\"\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-width=\"100%\" draggable=\"false\" data-ratio=\"1.2658227848101267\" data-w=\"711\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

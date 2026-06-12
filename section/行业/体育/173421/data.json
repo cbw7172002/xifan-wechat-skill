@@ -1,0 +1,7 @@
+{
+  "style_name": "世界杯图片标题简约绿色黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"173421\"><section style=\"margin: 10px auto;display: flex;flex-direction: column;box-sizing: border-box;\"><section class=\"assistant\" style=\"width: 60px;margin-left: auto;margin-bottom: -35px;z-index: 3;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"0.6228373702422145\" data-w=\"578\"></section><section class=\"135bg\" style=\"background: url(https://bcn.135editor.com/files/images/editor_styles/9d2ca0afc27230491249fae35f179bc8.png) no-repeat center center;background-size: 100% 100%;padding: 12px 15px;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #ffffff;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">美加墨世界杯</strong></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "style_name": "平安夜圣诞节简约底色标题",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"121154\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section style=\"transform-style: preserve-3d;\"><section style=\"transform: translateZ(10px)\"><section style=\"transform-style: preserve-3d;\"><section class=\"assistant\" style=\"box-sizing:border-box;width: 15px;margin: 0 auto; transform: translateZ(10px)\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0001.gif\" data-ratio=\"0.9301310043668122\" data-w=\"229\"></section><section class=\"assistant\" style=\"box-sizing:border-box;width: 125px;margin: -10px auto 0; transform: translateZ(5px)\"><img class=\"assistant\" style=\"max-width: 100% !important;box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0002.png\" data-ratio=\"0.0821917808219178\" data-w=\"219\"></section></section></section><section style=\"letter-spacing: 1.5px;font-size: 16px;color: #ffffff;background-color: #2f7f43;padding: 6px 15px ;transform: translateZ(5px);margin: -5px 0 0;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">圣诞节快乐</strong></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.png"
+  ]
+}

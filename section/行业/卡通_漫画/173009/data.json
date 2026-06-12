@@ -1,0 +1,8 @@
+{
+  "style_name": "六一儿童节图片标题卡通粉色黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"173009\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section style=\"display: flex;align-items: flex-end;\"><section style=\"flex-shrink: 0;margin-right: -10px;\"><section class=\"assistant\" style=\"width: 30px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.575\" data-w=\"320\"></section></section><section style=\"padding: 0 10px 0 0; ;box-sizing:border-box;\"><section class=\"assistant\" style=\"width: 24px;margin-left: auto;margin-bottom: -22px;margin-right: -12px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.gif\" data-ratio=\"1.0251046025104602\" data-w=\"239\"></section><section style=\"font-size: 16px;color: #8a2d31;text-align: center;padding: 0 15px;box-sizing:border-box;\"><strong class=\"135brush\" data-brushtype=\"text\">童心飞扬 快乐六一</strong></section><section style=\"width: 100%;height: 5px;background: url(https://bcn.135editor.com/files/images/editor_styles/7d54ec6af400f578b9dd4b8ddc2f4172.png) no-repeat center center;background-size: 100% 100%;border-radius: 25px;margin-top: 4px;box-sizing:border-box;max-width:100% !important;\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.gif"
+  ]
+}

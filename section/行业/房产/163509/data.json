@@ -1,0 +1,7 @@
+{
+  "style_name": "杂志极简通用上下图文莫兰迪色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"163509\"><section style=\"margin: 10px auto;\"><section style=\"background-color: #e6dfd4;padding-left: 30px;margin-left: 75px;box-sizing:border-box;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1\" data-w=\"498\"></section></section><section style=\"font-size: 55px;color: #1f1f1f;text-align: left;/* margin-left: -40px; */margin-top: -40px;\" class=\"\"><em><span class=\"135brush\" data-brushtype=\"text\">ONE</span></em></section><section style=\"margin: 10px 0 0;\"><section data-autoskip=\"1\" class=\"135brush\" style=\"text-align: right; line-height: 2; letter-spacing: 1.5px; font-size: 14px; color: rgb(51, 51, 51); background-color: transparent;\"><p>当日复一日的生活自然流淌其中</p><p>当居住者不再察觉设计的痕迹</p><p>空间才真正完成了它的使命</p></section><section style=\"width: 20%;height: 3px;background-color: #beb3a2;-webkit-clip-path:polygon(5% 0,100% 0,100% 100%,0 100%);margin-top: 15px;margin-left: auto;box-sizing:border-box;max-width:20% !important;\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

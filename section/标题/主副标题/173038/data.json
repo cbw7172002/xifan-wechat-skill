@@ -1,0 +1,8 @@
+{
+  "style_name": "六一儿童节编号标题卡通黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"173038\"><section style=\"margin: 10px auto;\"><section style=\"padding-left: 20px;box-sizing:border-box;\"><section style=\" text-align: left;line-height: 1.1em; \"><em><span style=\"font-size: 30px;color: #ffffff;text-shadow:#ff9376 0em 0.033em 0em, #ff9376 0.033em 0em 0em,#ff9376 0.033em 0.033em 0em, #ff9376 -0.033em -0.033em 0em, #ff9376 0.033em -0.033em 0em, #ff9376 -0.033em 0.033em 0em, #ff9376 0em -0.033em 0em,#ff9376 -0.033em 0em 0em;\"><strong>0</strong><strong class=\"autonum\" data-original-title=\"\" title=\"\">1</strong></span></em>&nbsp;&nbsp;<span style=\"color: #a1e3ff;font-size: 12px;\" class=\"135brush\" data-brushtype=\"text\">CHILDREN'S DAY</span></section><section style=\"font-size: 16px;color: #c6552e;text-align: left; \"><strong class=\"135brush\" data-brushtype=\"text\">童趣六月 欢度六一 </strong></section></section><section class=\"assistant\" style=\"width: 50px;margin-left: auto;margin-right: 32px;margin-top: -55px;margin-bottom: -25px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.3790983606557377\" data-w=\"488\"></section><section class=\"assistant\" style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.0953125\" data-w=\"640\"></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.png"
+  ]
+}

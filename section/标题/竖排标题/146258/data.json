@@ -1,0 +1,5 @@
+{
+  "style_name": "竖排大标题主副标题极简蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"146258\"><section style=\"margin: 10px auto; text-align: center;\"><section style=\"display: inline-block;\"><section><section style=\"width: 50px;height: 50px;border-radius: 100%;background-color: #e1f1f9;margin-left: auto;margin-bottom: -30px;margin-right: -14px;box-sizing:border-box;\"></section><section style=\"display: flex;display: flex;\"><section class=\"135brush\" data-brushtype=\"text\" style=\"font-size: 38px;color: #1961cd;text-align: center;margin: 0 5px;line-height: 1.2em;\"><p><strong>简</strong></p><p><strong>约</strong></p><p><span style=\"color: #99cfea;\"><strong>标</strong></span></p><p><strong>题</strong></p></section><section><section style=\"font-size: 14px;color: #99cfea;text-align: center;writing-mode: vertical-lr;\">SIMPLIFIED TITLE DESIGN</section></section></section></section></section></section></section>",
+  "asset": []
+}

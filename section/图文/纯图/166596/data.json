@@ -1,0 +1,10 @@
+{
+  "style_name": "年终总结四图红色商务样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"166596\"><section data-op=\"division\" style=\"margin: 10px auto;\"><section style=\" display: flex; justify-content: space-between; box-sizing: border-box;\" class=\"\"><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.8032128514056225\" data-w=\"249\"></section></section><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.8032128514056225\" data-w=\"249\"></section></section></section><section style=\"display: flex;justify-content: space-between;box-sizing: border-box;margin-top: 3%;\" class=\"\"><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.8032128514056225\" data-w=\"249\"></section></section><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.8032128514056225\" data-w=\"249\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png",
+    "asset/0004.png"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "style_name": "向下箭头引导阅读原文线条黄色底色内容边框内容",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"88029\"><section style=\"margin-left:5%;margin-top:10px;position:relative;margin-bottom:15px;\"><span style=\"padding-bottom: 9px;padding-right:5px; border:1px solid #A8A8A8;\"><span style=\"padding:3px;background:#FEF599;display:inline-block;margin-left:-7px;margin-top:-5px;font-size: 13px;color: #646464;\">可点击下方“<span style=\"padding: 3px; display: inline-block; margin-left: -7px; margin-top: -5px; font-size: 13px; color: #4F81BD; background: #FEF599;\">阅读原文</span>”了解更多详情</span></span><section style=\"box-sizing:border-box;position:absolute;width:12px;height:12px;border-right:1px solid #A8A8A8;border-bottom:1px solid #A8A8A8;transform:rotate(45deg);background:#fff;top:26px;left:30px;\"></section><section style=\"box-sizing:border-box;position:absolute;width:14px;height:14px;border-right:1px solid #A8A8A8;border-bottom:1px solid #A8A8A8;transform:rotate(45deg);top:29px;left:29px;\"></section></section></section>",
+  "asset": []
+}

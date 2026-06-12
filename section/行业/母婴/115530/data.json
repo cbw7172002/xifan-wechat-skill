@@ -1,0 +1,7 @@
+{
+  "style_name": "乐享亲子时光可爱简约底色标题",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"115530\"><section style=\"margin: 10px auto;\"><section style=\"display: flex;justify-content: center;align-items: flex-end;transform-style: preserve-3d \"><section class=\"assistant\" style=\"box-sizing:border-box; width: 30px; margin-right: -18px; height: auto; transform: translateZ(10px)\" width=\"30px\" data-width=\"30px\"><img class=\"assistant\" style=\"box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0001.png\" data-width=\"100%\" title=\"线条-粉色.png\" alt=\"\" data-ratio=\"1.7\" data-w=\"30\"></section><section style=\"background-color: #ffedf3; padding: 5px 20px 5px 30px; border-radius: 20px; box-sizing: border-box; transform: translateZ(5px)\"><section style=\"text-align: center;font-size: 16px;letter-spacing: 1.5px;color: #f17895;\"><strong class=\"135brush\" data-brushtype=\"text\">乐享亲子时光</strong></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

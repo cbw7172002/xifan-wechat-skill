@@ -1,0 +1,7 @@
+{
+  "style_name": "国家安全教育日底色标题简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"171412\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section><section class=\"assistant\" style=\"width: 35px;margin-bottom: -15px;margin-left: auto;z-index: 4;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.9464285714285714\" data-w=\"56\"></section><section style=\"background: linear-gradient(to right,#133ed2,#3788e2);padding: 10px 20px;margin: 0 15px 0 10px;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #ffffff;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">国家安全 人人有责</strong></section></section><section style=\"width: 50%;height: 12px;background: linear-gradient(to right,#55cdff,transparent);margin-top: -5px;z-index: 4;box-sizing:border-box;max-width:50% !important;transform: skewX(-26deg);-webkit-transform: skewX(-26deg);-moz-transform: skewX(-26deg);-o-transform: skewX(-26deg);\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

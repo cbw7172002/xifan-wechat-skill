@@ -1,0 +1,5 @@
+{
+  "style_name": "自定义自由布局",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"105041\"><section style=\"box-sizing: border-box;\" data-width=\"375\" data-height=\"500\" data-role=\"absolute-layout\"><section style=\"box-sizing:border-box;\" class=\"\"><p style=\"vertical-align:inherit;font-size:18px;text-align:center;\" align=\"center\">自由布局</p><p style=\"vertical-align:inherit;font-size:14px;color:#999;\">自由布局支持任意拖拽元素调整位置，精准定位，类似PS作图的方式。编辑完成的结果也像图片一样，在不同宽度会自动缩放适应，文字大小也会跟着缩放。最终显示效果请手机预览确认。不建议全文都放在一个自由布局里。</p></section></section></section>",
+  "asset": []
+}

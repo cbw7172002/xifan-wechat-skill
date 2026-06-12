@@ -1,0 +1,8 @@
+{
+  "style_name": "春季养生双图绿色清新古风样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"171105\"><section style=\"margin: 10px auto;\"><section data-op=\"division\" style=\"display: flex;justify-content: space-between;align-items: flex-end;\"><section style=\"width: 49%;box-sizing:border-box;max-width:49% !important;\"><section style=\"border: 1px solid #95ce89;padding: 8px;background-color: #ffffff;box-sizing:border-box;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1\" data-w=\"221\"></section></section></section><section style=\"width: 47%;box-sizing:border-box;max-width:47% !important;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.996031746031746\" data-w=\"252\"></section><section style=\"margin-top: 10px;\"><section style=\"font-size: 16px;color: #6ebc5e;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">春归万物生</strong></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

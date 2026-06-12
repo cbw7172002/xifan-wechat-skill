@@ -1,0 +1,9 @@
+{
+  "style_name": "中国航天日分割线紫色简约卡通样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"splitline\" data-tools=\"135编辑器\" data-id=\"171881\"><section style=\"margin: 10px auto;\"><section style=\"padding-bottom: 10px;box-sizing:border-box;\"><section class=\"assistant\" style=\"width: 16px;margin-bottom: -14px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.0161290322580645\" data-w=\"124\"></section><section style=\"width: 85%;height: 10px;background: linear-gradient(to right,#ebebff,#fbfbff);margin-bottom: -15px;box-sizing:border-box;max-width:85% !important;\"><section style=\"width: 24px;height: 100%;border-radius: 0 100% 0 0;background-color: #ffffff;box-sizing:border-box;\"></section></section><section class=\"assistant\" style=\"width: 55px;margin: 0 auto;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.6934931506849316\" data-w=\"584\"></section><section class=\"assistant\" style=\"width: 16px;margin-bottom: -9px;margin-left: auto;margin-top: -28px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1.0161290322580645\" data-w=\"124\"></section><section style=\"width: 85%;height: 10px;background: linear-gradient(to left,#ebebff,#fbfbff);margin-left: auto;box-sizing:border-box;max-width:85% !important;\"><section style=\"width: 27px;height: 100%;border-radius: 0 0 0 100%;background-color: #ffffff;margin-left: auto;box-sizing:border-box;\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.png",
+    "asset/0003.gif"
+  ]
+}

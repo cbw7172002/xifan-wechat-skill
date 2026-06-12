@@ -1,0 +1,10 @@
+{
+  "style_name": "世界粮食日四图简约黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"165029\"><section data-op=\"division\" style=\"margin: 10px auto; display: flex; justify-content: space-between;\"><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.1693548387096775\" data-w=\"248\"></section><section style=\"width: 100%;margin-top: 8%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.6895161290322581\" data-w=\"248\"></section></section><section style=\"width: 48%;box-sizing:border-box;max-width:48% !important;\"><section style=\"width: 100%;margin-top: 10%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-ratio=\"0.6895161290322581\" data-w=\"248\"></section><section style=\"width: 100%;margin-top: 7%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0004.png\" data-ratio=\"1.1693548387096775\" data-w=\"248\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png",
+    "asset/0004.png"
+  ]
+}

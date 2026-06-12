@@ -1,0 +1,7 @@
+{
+  "style_name": "年终总结上下图文红色商务样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"166605\"><section style=\"margin: 10px auto; display: flex; flex-direction: column;\"><section style=\"width: 34px;height: 34px;background-color: #f53326;-webkit-clip-path:polygon(0 0,100% 0%,100% 100%);margin-left: auto;margin-bottom: -34px;z-index: 3;box-sizing:border-box;\"></section><section style=\"background-color: #fff1de;margin-left: 16px;z-index: 1;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;transform: translate(-10px,10px);-webkit-transform: translate(-10px,10px);-moz-transform: translate(-10px,10px);-o-transform: translate(-10px,10px);\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.7535641547861507\" data-w=\"491\"></section></section><section style=\"width: 60px;height: 60px;background-color: #f53326;-webkit-clip-path:polygon(0 0,100% 100%,0 100%);margin-top: -44px;box-sizing:border-box;\"></section><section data-autoskip=\"1\" class=\"135brush\" style=\"text-align: justify;line-height:1.75em;letter-spacing: 1.5px;font-size:14px;color:#333333;background-color: transparent; padding-top: 15px;padding-left: 10px;padding-right: 10px;box-sizing:border-box;\"><p>面对复杂的市场环境，我们精准施策，全年实现营业收入2.5亿元，同比增长18%，利润总额达3500万元，核心KPI完成率达112%，圆满完成了集团下达的年度任务。特别是在第四季度，连续刷新单月销售纪录，为全年业绩冲刺画上了圆满的句号。</p></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

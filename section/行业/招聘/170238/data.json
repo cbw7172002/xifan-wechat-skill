@@ -1,0 +1,7 @@
+{
+  "style_name": "春季招聘图片标题绿色商务卡通样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"170238\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section style=\"display: flex;\"><section style=\"flex-shrink: 0;margin-right: -22px;z-index: 3;\"><section class=\"assistant\" style=\"width: 45px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.0073982737361282\" data-w=\"811\"></section></section><section><section style=\"width: 100%;height: 16px;border: 1px solid #2d2221;background-color: #54c19e;max-width:100% !important;box-sizing:border-box;\"></section><section style=\"border: 1px solid #2d2221;background-color: #ffffff;padding: 9px 25px;margin: -10px 10px 0;box-sizing:border-box;\"><section style=\"font-size: 16px;color: #373737;text-align: center;\"><strong class=\"135brush\" data-brushtype=\"text\">春日纳贤 职创未来</strong></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

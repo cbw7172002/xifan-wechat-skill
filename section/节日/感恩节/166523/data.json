@@ -1,0 +1,9 @@
+{
+  "style_name": "感恩节双图橙色方格样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"166523\"><section style=\"margin: 10px auto; display: flex; justify-content: space-between; align-items: flex-end;\" class=\"\"><section style=\"width: 60%;box-sizing:border-box;max-width:60% !important;\" class=\"\"><section class=\"135bg\" style=\"background: #fed8ba url(https://bcn.135editor.com/files/images/editor_styles/67544ffadff18aca2926fbe1a31145a7.png) repeat center center;background-size: auto;padding: 14px;border-radius: 100%;box-sizing:border-box;\"><section style=\"width: 100%;border-radius: 100%;overflow: hidden; ;max-width:100% !important;box-sizing:border-box;\" class=\"\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1\" data-w=\"309\"></section></section><section class=\"assistant\" style=\"width: 50px;margin-left: auto;margin-top: -42px;margin-right: 5px;box-sizing:border-box;transform: rotate(70deg);-webkit-transform: rotate(70deg);-moz-transform: rotate(70deg);-o-transform: rotate(70deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.74\" data-w=\"512\"></section></section><section style=\"width: 38%;box-sizing:border-box;max-width:38% !important;\" class=\"\"><section style=\"width: 100%;border-radius: 100%;overflow: hidden; ;max-width:100% !important;box-sizing:border-box;\" class=\"\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1\" data-w=\"309\"></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png"
+  ]
+}

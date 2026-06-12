@@ -1,0 +1,8 @@
+{
+  "style_name": "简约蓝色手帐风图片标题",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"111390\"><section style=\"margin: 20px auto;\"><section style=\"display: flex;justify-content: center;\"><section><section style=\"display: flex;justify-content: flex-end;\"><section class=\"assistant\" style=\"box-sizing:border-box;width: 35px;\"><img class=\"assistant\" style=\"box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0001.gif\" data-ratio=\"1.0232558139534884\" data-w=\"43\"></section></section><section style=\"margin: -15px 0 0 0;padding: 0 11px;\"><section style=\"padding:0 15px;background-image: url(https://image2.135editor.com/cache/remote/aHR0cHM6Ly9tbWJpei5xbG9nby5jbi9tbWJpel9wbmcvdm5UNGhiYUxvWDZIWkQxZXFvRmljVXdwR3RPSklNamNzOTl2WmxHZ1gzZ09rdklnbnE3YkxBTm1INHlnVEJLeVF2bnNpY3NQTUtGOVo0RlBzTm1NdE5ZUS8wP3d4X2ZtdD1wbmc=);background-repeat: repeat;\"><section style=\"font-size: 14px;color: #ff96a2;text-align: center;padding: 0 6px;height: 40px;line-height: 40px;\"><strong class=\"135brush\" data-brushtype=\"text\">点击蓝字<span>&nbsp;</span> 关注我们</strong></section></section></section><section style=\"margin: -25px 0 0 0;\"><section class=\"assistant\" style=\"box-sizing:border-box;width: 35px;\"><img class=\"assistant\" style=\"box-sizing:border-box;vertical-align:inherit;width: 100%; display: block;\" src=\"asset/0002.jpg\" data-ratio=\"1\" data-w=\"89\"></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.jpg"
+  ]
+}

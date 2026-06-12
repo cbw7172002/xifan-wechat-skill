@@ -1,0 +1,11 @@
+{
+  "style_name": "纯图片四图多图组合样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"149854\"><section style=\"margin: 10px auto;\"><section style=\"display: flex;justify-content: center;align-items: flex-end;\" class=\"\" data-op=\"division\"><section style=\"width: 50%;box-sizing:border-box;max-width:50% !important;\" class=\"\"><section style=\"max-width: 100% !important;width: 100%;box-sizing:border-box;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.2270916334661355\" data-w=\"251\"></section><section style=\"max-width: 100% !important;width: 100%;margin: 10px 0px;box-sizing:border-box;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.2282157676348548\" data-w=\"241\"></section><section style=\"max-width: 100% !important;width: 100%;box-sizing:border-box;\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-ratio=\"0.6910569105691057\" data-w=\"369\"></section></section><section style=\"width: 50%;margin-left: 10px;box-sizing:border-box;max-width:50% !important;\" class=\"\"><section style=\"max-width: 100% !important;width: 100%;margin: 10px 0px;box-sizing:border-box;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0004.png\" data-ratio=\"1.2287822878228782\" data-w=\"271\"></section><section style=\"max-width: 100% !important;width: 100%;box-sizing:border-box;\" class=\"\"><img style=\"vertical-align:inherit;width: 100%;display: block;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0005.png\" data-ratio=\"1.226148409893993\" data-w=\"283\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png",
+    "asset/0004.png",
+    "asset/0005.png"
+  ]
+}

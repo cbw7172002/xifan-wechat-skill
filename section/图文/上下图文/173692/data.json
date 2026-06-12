@@ -1,0 +1,8 @@
+{
+  "style_name": "端午节传统节日上下图文古风绿色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"173692\"><section style=\"margin: 10px auto;\"><section class=\"assistant\" style=\"width: 30px;margin-bottom: -30px;margin-left: 0px;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"1\" data-w=\"192\"></section><section style=\"padding: 1px;background: linear-gradient(to bottom,#ffffff,#93bc5f);box-sizing:border-box;\"><section style=\"padding: 12px;background: linear-gradient(to bottom,#ffffff,#fefff0);box-sizing:border-box;\"><section style=\"width: 100%;border-radius: 10px;overflow: hidden;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.5954415954415955\" data-w=\"702\"></section><section data-autoskip=\"1\" class=\"135brush\" style=\"text-align: justify;line-height:1.75em;letter-spacing: 1.5px;font-size:14px;color:#333333;background-color: transparent;padding-top: 10px;box-sizing:border-box;\"><p>农历五月初五，我们迎来兼具自然与人文内涵的传统佳节—— 端午节。作为我国四大传统节日之一，端午节承载着驱邪避疫、追思先贤的文化内核，2009年更入选世界非物质文化遗产名录，是流淌千年的文化瑰宝。</p></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.png"
+  ]
+}

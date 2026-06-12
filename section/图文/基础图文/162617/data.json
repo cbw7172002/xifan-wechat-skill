@@ -1,0 +1,7 @@
+{
+  "style_name": "加油优惠上下图文简约红色黄色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"162617\"><section style=\"margin: 10px auto;\"><section style=\"background: linear-gradient(to bottom,#ffbb3a,#e32601);padding: 4px;box-sizing:border-box;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.6381322957198443\" data-w=\"514\"></section></section><section style=\"background-color: #fffcf3;padding: 20px 15px;margin-top: 15px;box-sizing:border-box;\"><section data-autoskip=\"1\" class=\"135brush\" style=\"text-align: justify;line-height:1.75em;letter-spacing: 1.5px;font-size:14px;color:#333333;background-color: transparent;\"><p>加油站作为存在潜在风险的特殊场所，空气中弥漫的油气若与火源、静电等接触，极易引发火灾、爆炸等安全事故，不仅会导致车辆损毁、设施损坏，更可能危及生命安全。</p></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "style_name": "杂志极简通用单图莫兰迪色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"163506\"><section style=\"margin: 10px auto; display: flex;\"><section style=\"width: 80%;box-sizing:border-box;max-width:80% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.3856893542757418\" data-w=\"573\"></section><section style=\"width: 20%;text-align: center;box-sizing:border-box;max-width:20% !important;\"><section style=\"font-size: 51px;text-align: left;color: #ffffff;writing-mode: vertical-lr;width: 65px;display: inline-block;text-shadow:#1f1f1f 0em 0.02em 0em, #1f1f1f 0.02em 0em 0em,#1f1f1f 0.02em 0.02em 0em, #1f1f1f -0.02em -0.02em 0em, #1f1f1f 0.02em -0.02em 0em, #1f1f1f -0.02em 0.02em 0em, #1f1f1f 0em -0.02em 0em,#1f1f1f -0.02em 0em 0em;box-sizing:border-box;\"><strong class=\"135brush\" data-brushtype=\"text\">MAGAZINE</strong></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

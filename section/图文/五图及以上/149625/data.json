@@ -1,0 +1,11 @@
+{
+  "style_name": "五图纯图片清新绿色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"149625\"><section style=\"margin: 10px auto;\"><section data-op=\"division\" style=\"display: flex;justify-content: space-between;\"><section style=\"width: 32%;display: flex;flex-direction: column;justify-content: space-between;box-sizing:border-box;max-width:32% !important;\" class=\"\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:inherit;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" draggable=\"false\" data-ratio=\"0.9568965517241379\" data-w=\"232\"></section><section style=\"width: 100%;margin-top: 11px;max-width:100% !important;box-sizing:border-box;\" class=\"\"><img style=\"width: 100%; display: block;vertical-align:inherit;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" draggable=\"false\" data-ratio=\"1.8189655172413792\" data-w=\"232\"></section></section><section style=\"width: 29%;box-sizing:border-box;max-width:29% !important;\"><img style=\"width: 100%; display: block;vertical-align:inherit;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" draggable=\"false\" data-ratio=\"3.2142857142857144\" data-w=\"210\"></section><section style=\"width: 30.5%;display: flex;flex-direction: column;justify-content: space-between;box-sizing:border-box;max-width:30.5% !important;\"><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:inherit;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0004.png\" draggable=\"false\" data-ratio=\"1.9230769230769231\" data-w=\"221\"></section><section style=\"width: 100%;margin-top: 15px;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:inherit;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0005.png\" draggable=\"false\" data-ratio=\"0.9592760180995475\" data-w=\"221\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png",
+    "asset/0004.png",
+    "asset/0005.png"
+  ]
+}

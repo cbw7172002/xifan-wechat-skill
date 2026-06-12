@@ -1,0 +1,8 @@
+{
+  "style_name": "全国会议单图党政红色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"169943\"><section style=\"margin: 10px auto;\"><section class=\"assistant\" style=\"width: 65px;margin-bottom: -20px;margin-left: auto;margin-top: -11px;margin-right: 30px;box-sizing:border-box;transform: rotateZ(0deg);-webkit-transform: rotateZ(0deg);-moz-transform: rotateZ(0deg);-o-transform: rotateZ(0deg);\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.gif\" data-ratio=\"0.631578947368421\" data-w=\"342\"></section><section style=\"width: 100%;max-width:100% !important;box-sizing:border-box;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.6800766283524904\" data-w=\"522\"></section><section style=\"width: 100%;height: 4px;background: linear-gradient(to right,#febc57,#ffffff);margin-top: 5px;max-width:100% !important;box-sizing:border-box;\"></section><section style=\"width: 20px;margin-left: auto;margin-top: -5px;margin-right: 6px;z-index: 3;box-sizing:border-box;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 37 24\" style=\"display: block;\" xml:space=\"default\"><g id=\"图层_2\" data-name=\"图层 2\"><g id=\"图层_1-2\" data-name=\"图层 1\"><path d=\"M15.49,15.43,8.6,24V15.44H0V0H15.47V15.42Z\" style=\"fill:#febb54;fill-rule:evenodd\"></path><path d=\"M37,15.44,30.12,24V15.44H21.53V0H37V15.44Z\" style=\"fill:#febb54;fill-rule:evenodd\"></path></g></g></svg></section></section></section>",
+  "asset": [
+    "asset/0001.gif",
+    "asset/0002.png"
+  ]
+}

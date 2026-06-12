@@ -1,0 +1,9 @@
+{
+  "style_name": "五一劳动节表彰三图红色商务样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"158402\"><section style=\"margin: 10px auto;\"><section data-op=\"division\" style=\"display: flex;justify-content: space-between;\"><section style=\"width: 32%;box-sizing:border-box;max-width:32% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.3212121212121213\" data-w=\"165\"></section></section><section style=\"width: 32%;box-sizing:border-box;max-width:32% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.3212121212121213\" data-w=\"165\"></section></section><section style=\"width: 32%;box-sizing:border-box;max-width:32% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.png\" data-ratio=\"1.3212121212121213\" data-w=\"165\"></section></section></section><section style=\"width: 100%;height: 4px;background: linear-gradient(to right,#ffc975,#f7f5d3,#ffc975);box-sizing:border-box;max-width:100% !important;\"></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.png"
+  ]
+}

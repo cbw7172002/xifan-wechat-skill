@@ -1,0 +1,5 @@
+{
+  "style_name": "肿瘤科框线标题简约蓝色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"163917\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\" class=\"\"><section class=\"\"><section style=\"width: 60%;height: 6px;background: linear-gradient(to left,#b2d7ff,#f6fdfc); margin-left: auto;box-sizing:border-box;max-width:60% !important;\" data-width=\"60%\" class=\"\"></section><section style=\"margin: 4px 5px;\"><section style=\"font-size: 16px;color: #0879e2;text-align: center;\" class=\"\"><strong class=\"135brush\" data-brushtype=\"text\">&nbsp;肿瘤科普知多少&nbsp;</strong></section></section><section style=\"width: 60%;height: 6px;background: linear-gradient(to right,#b2d7ff,#f6fdfc); ;box-sizing:border-box;max-width:60% !important;\" data-width=\"60%\" class=\"\"></section></section></section></section>",
+  "asset": []
+}

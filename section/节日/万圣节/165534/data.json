@@ -1,0 +1,10 @@
+{
+  "style_name": "万圣节三图卡通紫色棕色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"165534\"><section style=\"margin: 10px auto; display: flex; justify-content: center; align-items: flex-end;\"><section style=\"width: 60%;box-sizing:border-box;max-width:60% !important;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.7151515151515152\" data-w=\"330\"></section><section style=\"background-color: #ffdcae;padding: 10px;margin-top: 20px;margin-right: 22%;box-sizing:border-box;transform: rotate(-5deg);-webkit-transform: rotate(-5deg);-moz-transform: rotate(-5deg);-o-transform: rotate(-5deg);\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"0.9702970297029703\" data-w=\"202\"></section></section></section><section style=\"width: 50%;margin-left: -10.1%;z-index: 3;box-sizing:border-box;max-width:50% !important;\"><section class=\"assistant\" style=\"width: 60px;margin: 0 auto; ;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0003.gif\" data-ratio=\"0.7644444444444445\" data-w=\"225\"></section><section style=\"background-color: #a793d2;padding: 10px;margin-bottom: 15%;box-sizing:border-box;\"><section style=\"width: 100%;box-sizing:border-box;max-width:100% !important;\"><img style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0004.png\" data-ratio=\"1.2107438016528926\" data-w=\"242\"></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png",
+    "asset/0003.gif",
+    "asset/0004.png"
+  ]
+}

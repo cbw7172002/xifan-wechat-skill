@@ -1,0 +1,8 @@
+{
+  "style_name": "中国风佛教养生边框双图",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"96676\"><section style=\"margin: 10px auto;\"><section style=\"display:flex;justify-content:center;align-items:center;\"><section style=\"width:50%;background:#f1ece7;box-sizing:border-box;max-width:50% !important;\"><section style=\"padding:15px 10px;box-sizing: border-box;\" class=\"\"><section style=\"width:100%;max-width:100% !important;box-sizing:border-box;\" class=\"\"><img class=\"135brush\" style=\"width:100%;display:block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"1.3633333333333333\" data-w=\"600\"></section></section></section><section style=\"width:50%;background:#fff;box-sizing:border-box;max-width:50% !important;\"><section style=\"padding:6px 10px;box-sizing: border-box;\" class=\"\"><section style=\"border:1px solid #333;padding:8px 10px;box-sizing: border-box;\" class=\"\"><section style=\"width:100%;max-width:100% !important;box-sizing:border-box;\" class=\"\"><img class=\"135brush\" style=\"width:100%;display:block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0002.png\" data-ratio=\"1.365\" data-w=\"600\"></section></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png",
+    "asset/0002.png"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "style_name": "边框重叠上下图文布局",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"90926\"><section style=\"padding: 10px;box-sizing:border-box;\"><section style=\"padding-left:10px; padding-top:10px; background-image:url(https://bdn.135editor.com/files/images/editor_styles/5e0c681c588abf385ac0c5c9f5c9beda.jpg); background-repeat:no-repeat; background-size:90% 90%;box-sizing:border-box;\"><img style=\"width:100%; display:block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.jpg\" data-ratio=\"0.6754057428214731\" data-w=\"480\"></section><section style=\"width:100%; margin-top:-25px;box-sizing:border-box;max-width:100% !important;\"><section style=\"width:50px; height:50px; border:solid 2px #4e4e4e; margin-left:-10px;box-sizing:border-box;\"></section></section><section style=\"width:100%; margin-top:-10px;box-sizing:border-box;max-width:100% !important;\"><section style=\"display:inline-block; font-size:14px; background-color:#4e4e4e; line-height:20px; padding:0px 8px; color:#fff; margin-left:15px;box-sizing:border-box;\">十月</section></section><section style=\"padding-left:10px; font-size:14px; color:#4e4e4e; margin-top:20px;box-sizing:border-box;\"><p>人生就是这样,</p><p>带着笑去面对所有事，</p><p>上帝才会给你好运。</p></section></section></section>",
+  "asset": [
+    "asset/0001.jpg"
+  ]
+}

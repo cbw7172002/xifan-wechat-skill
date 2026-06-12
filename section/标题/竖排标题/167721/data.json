@@ -1,0 +1,7 @@
+{
+  "style_name": "尾牙宴竖排标题中国风红色样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-role=\"title\" data-tools=\"135编辑器\" data-id=\"167721\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section style=\"display: flex;\"><section style=\"border-right: 1px solid #fcd289;padding-right: 5px;box-sizing:border-box;\"><section style=\"font-size: 24px;color: #bf0808;text-align: center;width: 24px;line-height: 1.1em; ;box-sizing:border-box;\"><strong class=\"135brush\" data-brushtype=\"text\">福运盈门宴</strong></section></section><section style=\"flex-shrink: 0;display: flex;flex-direction: column;align-items: center;padding-left: 4px;box-sizing:border-box;\"><section><section style=\"font-size: 14px;color: #d9b49b;text-align: center;width: 14px;line-height: 1.1em; ;box-sizing:border-box;\"><strong class=\"135brush\" data-brushtype=\"text\">尾牙宴套餐</strong></section></section><section style=\"flex-shrink: 0;padding-top: 5px;box-sizing:border-box;\"><section class=\"assistant\" style=\"width: 24px;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.9965277777777778\" data-w=\"288\"></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}

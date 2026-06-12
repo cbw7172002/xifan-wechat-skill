@@ -1,0 +1,7 @@
+{
+  "style_name": "AI科技END结束蓝色科技风样式",
+  "code": "<section class=\"_135editor\" draggable=\"true\" data-tools=\"135编辑器\" data-id=\"172841\"><section style=\"margin: 10px auto; display: flex; justify-content: center;\"><section style=\"display: flex;flex-direction: column;\"><section class=\"assistant\" style=\"width: 24px;margin-left: -10px;margin-bottom: -7px;z-index: 3;box-sizing:border-box;\"><img class=\"assistant\" style=\"width: 100%; display: block;vertical-align:baseline;box-sizing:border-box;max-width:100% !important;\" src=\"asset/0001.png\" data-ratio=\"0.9130434782608695\" data-w=\"46\"></section><section style=\";border: 1px solid #0574ff;box-sizing:border-box;transform: skew(-10deg);-webkit-transform: skew(-10deg);-moz-transform: skew(-10deg);-o-transform: skew(-10deg);\"><section style=\"background: linear-gradient(to right,#0b76ff,#7b8cff);transform: translate(-4px, -4px);-webkit-transform: translate(-4px, -4px);-moz-transform: translate(-4px, -4px);-o-transform: translate(-4px, -4px);\"><section style=\"padding: 6px 10px;box-sizing:border-box;transform: skew(10deg);-webkit-transform: skew(10deg);-moz-transform: skew(10deg);-o-transform: skew(10deg);\"><section style=\"font-size: 16px;color: #ffffff;text-align:center;\"><strong class=\"135brush\" data-brushtype=\"text\">END</strong></section></section></section></section></section></section></section>",
+  "asset": [
+    "asset/0001.png"
+  ]
+}
